@@ -1,0 +1,3 @@
+# Invented names, addresses, phone numbers, amounts and dates for en_US, fr_FR and zh_TW (MIT
+# licence; PyPI, read 2026-12-18).
+faker==40.83.0

@@ -1,0 +1,6 @@
+# Qwen3.5's image and video processors need both (checked 2026-12-18: without torchvision the
+# processor refuses to load). torchvision 0.29.2 is the newest on PyPI and declares torch>=2.14.0;
+# with torch 2.15.0 its image processing works (the same day's probe); its compiled operators are
+# not used here.
+pillow==13.0.0
+torchvision==0.29.2

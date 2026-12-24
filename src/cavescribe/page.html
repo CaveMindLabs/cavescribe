@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cavescribe: chats and letters, read into clean text</title>
+<meta name="description" content="A photo of a letter, a chat screenshot or a screen recording of a whole chat, read into clean, structured text by a small model fine-tuned for it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cavescribe: chats and letters, read into clean text">
+<meta property="og:description" content="A photo of a letter, a chat screenshot or a screen recording, read by a small model fine-tuned for it. English, French and Chinese.">
+<meta property="og:url" content="__ORIGIN__/">
+<meta property="og:image" content="__ORIGIN__/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cavescribe: chats and letters, read into clean text">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/icon.png">
+<meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1211" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M8 9.5h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-9l-5 4v-4H8a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z' fill='%23fff'/%3E%3Cpath d='M10 13.5h12M10 17.5h8' stroke='%230f766e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f6f5; --surface: #ffffff; --surface-2: #f0f3f2; --ink: #14191b; --ink-2: #39434a; --muted: #65717a;
+    --line: #e0e5e3; --accent: #0f766e; --accent-2: #0b5f58; --accent-soft: #e2f1ee; --accent-ink: #ffffff;
+    --warn: #8a5a00; --warn-soft: #fff7e6; --warn-line: #f0d595; --bad: #b42318;
+    --chat-bg: #ece8e1; --me: #d6f1e7; --them: #ffffff; --shadow: 0 1px 2px rgba(16, 24, 22, .06), 0 8px 24px rgba(16, 24, 22, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1211; --surface: #161c1b; --surface-2: #1c2422; --ink: #e8eeec; --ink-2: #c3ccc9; --muted: #93a09b;
+      --line: #29332f; --accent: #3fb8a6; --accent-2: #63cbbb; --accent-soft: #143430; --accent-ink: #04211d;
+      --warn: #f2c464; --warn-soft: #2a2414; --warn-line: #5a4a1f; --bad: #ff8a80;
+      --chat-bg: #111816; --me: #1c4a41; --them: #222b29; --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .25);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", sans-serif; color: var(--ink); background: var(--bg); }
+  a { color: var(--accent); }
+  button { font: inherit; color: inherit; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .hidden { display: none !important; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* The top bar: the name, and whether the model is online. */
+  .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 58px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 18px; letter-spacing: -.01em; }
+  .brand svg { width: 30px; height: 30px; flex: none; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px 5px 10px; font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+  .pill i { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); flex: none; }
+  .pill.on i { background: #22a06b; box-shadow: 0 0 0 3px color-mix(in srgb, #22a06b 22%, transparent); }
+  .pill.off i { background: #d6a019; }
+
+  /* The opening lines. */
+  .hero { padding: 34px 0 10px; }
+  .hero h1 { margin: 0; font-size: clamp(27px, 5.4vw, 38px); line-height: 1.12; letter-spacing: -.02em; }
+  .hero p { margin: 12px 0 0; color: var(--ink-2); font-size: 16.5px; max-width: 620px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .facts li { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; }
+  .facts svg { width: 15px; height: 15px; color: var(--accent); }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin: 16px 0; box-shadow: var(--shadow); }
+  h2 { font-size: 19px; margin: 0 0 4px; letter-spacing: -.01em; }
+  .card h2 { font-size: 17px; }
+  .muted { color: var(--muted); }
+
+  /* The three kinds of file. */
+  .modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .mode { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left; border: 1px solid var(--line); background: var(--surface-2); border-radius: 14px; padding: 12px; cursor: pointer; transition: border-color .15s, background .15s; }
+  .mode svg { width: 22px; height: 22px; color: var(--muted); }
+  .mode b { font-size: 14.5px; line-height: 1.25; }
+  .mode small { font-size: 12.5px; color: var(--muted); line-height: 1.3; }
+  .mode:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .mode[aria-selected="true"] { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 1px var(--accent) inset; }
+  .mode[aria-selected="true"] svg, .mode[aria-selected="true"] b { color: var(--accent-2); }
+
+  /* Where the file goes. */
+  .drop { display: block; margin-top: 12px; border: 1.5px dashed color-mix(in srgb, var(--muted) 45%, transparent); border-radius: 14px; background: var(--surface-2); cursor: pointer; transition: border-color .15s, background .15s; }
+  .drop:hover, .drop.over { border-color: var(--accent); background: var(--accent-soft); }
+  .drop-empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 26px 14px; }
+  .drop-empty svg { width: 30px; height: 30px; color: var(--accent); }
+  .drop-empty b { font-size: 15.5px; }
+  .drop-empty small { color: var(--muted); font-size: 13px; }
+  .chosen { display: flex; align-items: center; gap: 14px; padding: 12px; }
+  .chosen .thumb { width: 74px; height: 96px; flex: none; border-radius: 10px; overflow: hidden; background: var(--line); display: grid; place-items: center; }
+  .chosen .thumb img, .chosen .thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .chosen .meta { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .chosen .meta b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chosen .meta small { color: var(--muted); font-size: 13px; }
+  .chosen .meta .change { color: var(--accent); font-size: 13.5px; font-weight: 600; margin-top: 4px; }
+  .tag { display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: .02em; color: var(--accent-2); background: var(--accent-soft); border-radius: 6px; padding: 1px 7px; margin-right: 2px; vertical-align: 1px; }
+
+  .actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .go { flex: 1 1 220px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 18px; border: 0; border-radius: 12px; background: var(--accent); color: var(--accent-ink); font-weight: 650; font-size: 16px; cursor: pointer; transition: background .15s, opacity .15s; }
+  .go:hover:not(:disabled) { background: var(--accent-2); }
+  .go:disabled { opacity: .45; cursor: not-allowed; }
+  .ghost { flex: 0 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 48px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font-weight: 600; font-size: 15px; cursor: pointer; }
+  .ghost:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+  .ghost:disabled { opacity: .5; cursor: not-allowed; }
+  .ghost svg, .go svg { width: 18px; height: 18px; }
+  .tip { margin: 12px 0 0; font-size: 13.5px; color: var(--muted); }
+  .tip.warn { color: var(--warn); }
+  .error { margin: 12px 0 0; font-size: 14.5px; color: var(--bad); }
+
+  /* While it works: the steps, the screens, the conversation so far. */
+  .steps { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+  .steps li { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: var(--muted); }
+  .steps li::before { content: ""; display: block; height: 4px; border-radius: 3px; background: var(--line); }
+  .steps li.now { color: var(--ink); font-weight: 600; }
+  .steps li.now::before { background: linear-gradient(90deg, var(--accent) 40%, var(--line) 40%); background-size: 250% 100%; animation: flow 1.4s linear infinite; }
+  .steps li.done { color: var(--accent-2); }
+  .steps li.done::before { background: var(--accent); }
+  @keyframes flow { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+  .now-line { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 15px; }
+  .now-line .clock { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13.5px; }
+  .spin { width: 16px; height: 16px; flex: none; border-radius: 50%; border: 2px solid var(--accent-soft); border-top-color: var(--accent); animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .upload { height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: 10px; }
+  .upload div { height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+  .shots-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 16px; }
+  .shots-head b { font-size: 14.5px; }
+  .shots-head small { color: var(--muted); font-size: 13px; }
+  .shots { display: flex; gap: 10px; overflow-x: auto; padding: 10px 2px 6px; scroll-snap-type: x proximity; }
+  .shot { position: relative; flex: none; scroll-snap-align: start; border: 0; padding: 0; background: none; cursor: zoom-in; }
+  .shot img { display: block; height: 168px; width: auto; border-radius: 10px; border: 1px solid var(--line); transition: opacity .2s, transform .2s; }
+  .shot.wait img { opacity: .55; }
+  .shot.now img { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .shot .badge { position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; border-radius: 12px; display: none; place-items: center; font-size: 13px; font-weight: 700; background: var(--surface); border: 1px solid var(--line); }
+  .shot.done .badge, .shot.now .badge { display: grid; }
+  .shot.done .badge { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .shot.now .badge::after { content: ""; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--accent-soft); border-top-color: var(--accent); animation: spin .8s linear infinite; }
+  .shot .n { position: absolute; left: 6px; bottom: 6px; font-size: 11.5px; font-weight: 600; color: #fff; background: rgba(0, 0, 0, .55); border-radius: 6px; padding: 1px 6px; }
+  .skipped { font-size: 13px; color: var(--warn); margin: 2px 0 0; }
+
+  /* The reading. */
+  .result-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .result-head h2 { margin: 0; }
+  .result-tools { display: flex; gap: 8px; }
+  .small-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 7px 11px; font-size: 13.5px; font-weight: 600; cursor: pointer; }
+  .small-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .small-btn svg { width: 15px; height: 15px; }
+  .banner { display: flex; gap: 10px; align-items: flex-start; border-radius: 12px; padding: 11px 13px; font-size: 14px; margin-bottom: 12px; background: var(--accent-soft); color: var(--ink-2); }
+  .banner svg { width: 18px; height: 18px; flex: none; margin-top: 1px; color: var(--accent); }
+  .banner.warn { background: var(--warn-soft); border: 1px solid var(--warn-line); }
+  .banner.warn svg { color: var(--warn); }
+  .chat { background: var(--chat-bg); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .chat-top { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--surface); border-bottom: 1px solid var(--line); }
+  .avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: var(--accent-ink); background: var(--accent); flex: none; }
+  .chat-top b { display: block; line-height: 1.2; }
+  .chat-top small { color: var(--muted); font-size: 12.5px; }
+  .chat-body { padding: 10px 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+  .day { align-self: center; margin: 6px 0; font-size: 12.5px; color: var(--ink-2); background: color-mix(in srgb, var(--surface) 88%, transparent); border-radius: 8px; padding: 2px 10px; }
+  .msg { max-width: 84%; padding: 7px 10px 6px; border-radius: 14px; position: relative; overflow-wrap: anywhere; box-shadow: 0 1px 1px rgba(0, 0, 0, .06); animation: rise .25s ease-out both; }
+  .msg.them { align-self: flex-start; background: var(--them); border-top-left-radius: 5px; }
+  .msg.me { align-self: flex-end; background: var(--me); border-top-right-radius: 5px; }
+  .msg .who { font-size: 12.5px; font-weight: 700; color: var(--accent-2); margin-bottom: 1px; }
+  .msg .time { float: right; margin: 8px 0 -3px 10px; line-height: 1; font-size: 11px; color: var(--muted); }
+  .msg::after { content: ""; display: block; clear: both; }
+  .msg.seen { animation: none; }
+  .msg.photo { font-style: italic; color: var(--muted); }
+  @keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .more { align-self: center; display: inline-flex; align-items: center; gap: 8px; margin: 8px 0 2px; font-size: 13px; color: var(--muted); }
+  .letter { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 620px) { .letter.with-photo { grid-template-columns: 200px 1fr; } }
+  .letter figure { margin: 0; }
+  .letter figure button { border: 0; padding: 0; background: none; cursor: zoom-in; width: 100%; }
+  .letter figure img { width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); }
+  .fields { margin: 0; display: grid; grid-template-columns: max-content 1fr; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .fields dt, .fields dd { margin: 0; padding: 9px 12px; border-top: 1px solid var(--line); }
+  .fields dt:first-of-type, .fields dd:first-of-type { border-top: 0; }
+  .fields dt { color: var(--muted); font-size: 14px; background: var(--surface-2); }
+  .fields dd { font-weight: 600; overflow-wrap: anywhere; }
+  .took { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .took span { font-size: 12.5px; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; }
+
+  /* Asking about it. */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 12px; }
+  .chip { border: 1px solid var(--line); background: var(--surface-2); border-radius: 999px; padding: 6px 12px; font-size: 13.5px; cursor: pointer; }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .ask-row { display: flex; gap: 10px; align-items: stretch; }
+  .ask-row textarea { flex: 1; min-height: 48px; max-height: 180px; resize: none; overflow-y: auto; font: inherit; color: var(--ink); background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; }
+  .ask-row .go { flex: 0 0 auto; }
+  .answer { margin-top: 12px; white-space: pre-wrap; }
+  .answer.has { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; }
+
+  /* How it works, and what was measured. */
+  .how { margin: 34px 0 8px; }
+  .how-steps { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+  @media (min-width: 680px) { .how-steps { grid-template-columns: repeat(3, 1fr); } }
+  .how-steps li { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+  .how-steps .ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent-2); margin-bottom: 10px; }
+  .how-steps .ico svg { width: 20px; height: 20px; }
+  .how-steps b { display: block; margin-bottom: 4px; }
+  .how-steps p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+  .stats { display: grid; gap: 10px; margin-top: 14px; }
+  @media (min-width: 620px) { .stats { grid-template-columns: 1fr 1fr; } }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+  .stat .big { font-size: 34px; font-weight: 750; letter-spacing: -.02em; color: var(--accent-2); line-height: 1.1; }
+  .stat .what { font-weight: 600; margin-top: 2px; }
+  .stat .before { margin-top: 8px; font-size: 13.5px; color: var(--muted); }
+  .stat .bars { display: grid; gap: 4px; margin-top: 10px; }
+  .stat .bars span { display: block; height: 6px; border-radius: 4px; background: var(--line); overflow: hidden; }
+  .stat .bars i { display: block; height: 100%; border-radius: 4px; }
+  .stat .bars .was i { background: color-mix(in srgb, var(--muted) 60%, transparent); }
+  .stat .bars .now i { background: var(--accent); }
+  .note { font-size: 13.5px; color: var(--muted); margin: 12px 0 0; }
+  .offer { margin: 26px 0 0; padding: 18px; border-radius: 16px; background: var(--accent-soft); color: var(--ink); }
+  .offer b { display: block; font-size: 16.5px; margin-bottom: 4px; }
+  .foot { padding: 26px 18px 40px; color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: space-between; }
+
+  dialog { border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 92vh; }
+  dialog::backdrop { background: rgba(8, 12, 11, .78); }
+  dialog img { display: block; height: min(86vh, 1000px); width: auto; max-width: 94vw; object-fit: contain; border-radius: 12px; background: #fff; }
+  dialog button { position: fixed; top: 14px; right: 14px; width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .92); color: #111; font-size: 22px; cursor: pointer; }
+  @media (max-width: 520px) {
+    .mode { padding: 10px; }
+    .mode small { display: none; }
+    .card { padding: 15px; border-radius: 16px; }
+    .hero { padding-top: 26px; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Cavescribe, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0f766e"/><path d="M8 9.5h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-9l-5 4v-4H8a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z" fill="#fff"/><path d="M10 13.5h12M10 17.5h8" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round"/></svg>
+      Cavescribe
+    </a>
+    <span class="pill" id="pill" role="status"><i></i><span id="pill-text">Checking the model</span></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Chats and letters, read into clean text.</h1>
+    <p>A photo of a letter, a chat screenshot, or a screen recording of a whole conversation: a small model, fine-tuned for exactly this, reads it into structured text you can copy, download or ask about.</p>
+    <ul class="facts">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>English, French and Chinese</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>A small model on its owner's hardware</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Nothing you send is kept</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="try-title">
+    <h2 id="try-title" class="sr-only">Read a file</h2>
+    <div class="modes" role="tablist" aria-label="What to read">
+      <button class="mode" role="tab" data-kind="letter" aria-selected="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        <b>Letter</b><small>A photo or a scan</small>
+      </button>
+      <button class="mode" role="tab" data-kind="screen" aria-selected="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 8h6M9 11.5h4"/></svg>
+        <b>Chat screenshot</b><small>One screen of a chat</small>
+      </button>
+      <button class="mode" role="tab" data-kind="recording" aria-selected="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7v7M9.5 11.5 12 14l2.5-2.5"/></svg>
+        <b>Screen recording</b><small>A whole chat, scrolled</small>
+      </button>
+    </div>
+
+    <label class="drop" id="drop" for="file">
+      <input type="file" id="file" class="sr-only">
+      <span class="drop-empty" id="drop-empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg>
+        <b id="drop-title"></b>
+        <small id="drop-hint"></small>
+      </span>
+      <span class="chosen hidden" id="chosen">
+        <span class="thumb" id="chosen-thumb"></span>
+        <span class="meta">
+          <b id="chosen-name"></b>
+          <small id="chosen-size"></small>
+          <span class="change">Choose another file</span>
+        </span>
+      </span>
+    </label>
+
+    <div class="actions">
+      <button class="go" id="go" disabled></button>
+      <button class="ghost" id="example" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l14 9-14 9z"/></svg>
+        <span id="example-text">Use an example</span>
+      </button>
+    </div>
+    <p class="tip" id="tip" aria-live="polite"></p>
+    <p class="error hidden" id="error" role="alert"></p>
+  </section>
+
+  <section class="card hidden" id="progress" aria-live="polite">
+    <ol class="steps" id="steps"></ol>
+    <div class="now-line"><span class="spin" id="spin"></span><span id="now-text"></span><span class="clock" id="clock"></span></div>
+    <div class="upload hidden" id="upload"><div></div></div>
+    <div class="hidden" id="shots-box">
+      <div class="shots-head"><b id="shots-title"></b><small id="shots-note"></small></div>
+      <div class="shots" id="shots"></div>
+      <p class="skipped hidden" id="skipped"></p>
+    </div>
+  </section>
+
+  <section class="card hidden" id="result" aria-live="polite"></section>
+
+  <section class="card hidden" id="askcard" aria-labelledby="ask-title">
+    <h2 id="ask-title">Ask about it</h2>
+    <p class="muted" style="margin:0;font-size:14px">In any language. The same small model answers, from the reading above.</p>
+    <div class="chips" id="chips"></div>
+    <div class="ask-row">
+      <label for="question" class="sr-only">Your question</label>
+      <textarea id="question" rows="1" placeholder="Your question"></textarea>
+      <button class="go" id="ask" type="button">Ask</button>
+    </div>
+    <div class="answer" id="answer" aria-live="polite"></div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="how-steps">
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg></span><b>Cut</b><p>A screen recording is cut into the screens it scrolls through, each kept once, right on this server, with no model.</p></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Read</b><p>Each screen or photo is read by a small vision model (Qwen3.5, 0.8 billion parameters), fine-tuned on generated chats and letters in three languages.</p></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span><b>Join</b><p>The screens' messages become one conversation, each message once where screens overlap, ready to copy, download or ask about.</p></li>
+    </ol>
+    <div id="measured" class="hidden">
+      <h2 style="margin-top:28px">Measured</h2>
+      <div class="stats" id="stats"></div>
+      <p class="note">Before: the same base model, told the expected format in its prompt. After: fine-tuned. The test examples are generated like the training ones and were never used in training.</p>
+    </div>
+    <div class="offer hidden" id="offer">
+      <b>Want a full system like this, on your own machines or on a cloud server you own?</b>
+      <span id="offer-text">I have you covered.</span>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Cavescribe · a CaveMindLabs project</span>
+  <span id="foot-model">Nothing you send is kept: a file lives in memory and is deleted when its reading ends.</span>
+</footer>
+
+<dialog id="viewer" aria-label="A larger view">
+  <img id="viewer-img" alt="">
+  <button type="button" id="viewer-close" aria-label="Close">×</button>
+</dialog>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const KINDS = {
+  letter: { accept: "image/*", go: "Read the letter", title: "Take a photo of a letter, or choose one", hint: "A photo or a scan, as JPEG, PNG or WebP", noun: "letter" },
+  screen: { accept: "image/*", go: "Read the screenshot", title: "Choose a screenshot of a chat", hint: "One screen of a chat app, as a picture", noun: "screenshot" },
+  recording: { accept: "video/*", go: "Read the recording", title: "Choose a screen recording of a chat", hint: "Scroll through the chat while recording, MP4 or MOV", noun: "recording" },
+};
+const ASK = {
+  letter: ["How much is due, and by when?", "Who sent this, and why?", "Summarize it in one sentence."],
+  chat: ["Summarize the conversation.", "What was I asked to do?", "Was a time or a place agreed?"],
+};
+const FIELDS = { from: "From", to: "To", date: "Date", subject: "Subject", reference: "Reference", amount: "Amount", due: "Due", phone: "Phone" };
+const RECORDED_ON = "December 21, 2026";
+
+let kind = "letter";
+let chosen = null;        // { file, name, size, example }
+let previewUrl = null;
+let state = { reader: "unknown", max_mb: 50, contact: "", examples: [] };
+let reading = null;       // the last reading shown, for the questions
+let busy = false;
+let clock = null;
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const online = () => state.reader === "online";
+const megabytes = (n) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+const seconds = (s) => (s >= 90 ? `${Math.floor(s / 60)} min ${Math.round(s % 60)} s` : `${Math.round(s * 10) / 10} s`);
+const device = (d) => (d === "cuda" ? "on a graphics card" : "on a laptop's processor");
+
+// ---- the model's state, at the top and in the texts ----------------------------------------------
+async function checkModel() {
+  try {
+    const r = await fetch("/status", { cache: "no-store" });
+    state = { ...state, ...(await r.json()) };
+  } catch (e) {
+    state.reader = "unknown";
+  }
+  const pill = $("pill");
+  pill.classList.toggle("on", online());
+  pill.classList.toggle("off", !online());
+  $("pill-text").textContent = online() ? "Model online" : "Model on demand";
+  pill.title = online() ? `Reading ${device(state.device)}` : "The reading model runs on demand and is offline right now";
+  $("foot-model").textContent = online()
+    ? `${state.model || "Qwen3.5 0.8B"}, fine-tuned, reading ${device(state.device)} · nothing you send is kept`
+    : "The reading model runs on demand · cutting a recording works without it · nothing you send is kept";
+  $("offer").classList.toggle("hidden", !state.contact);  // the offer makes sense only with an address
+  if (state.contact) {
+    $("offer-text").innerHTML = `I have you covered: <a href="mailto:${esc(state.contact)}">${esc(state.contact)}</a>`;
+  }
+  if (state.measured && $("stats").childElementCount === 0) showMeasured(state.measured);
+  $("example").classList.toggle("hidden", !(state.examples || []).length);
+  refreshTexts();
+}
+
+function showMeasured(m) {
+  const stat = (after, before, what, on) => `
+    <div class="stat">
+      <div class="big">${esc(after)}%</div>
+      <div class="what">${esc(what)}</div>
+      <div class="bars" aria-hidden="true"><span class="now"><i style="width:${Number(after)}%"></i></span><span class="was"><i style="width:${Number(before)}%"></i></span></div>
+      <div class="before">${esc(before)}% before fine-tuning · ${esc(on)}</div>
+    </div>`;
+  $("stats").innerHTML =
+    stat(m.chats.after, m.chats.before, "of chat messages read exactly", `${m.chats.screens} test screens, ${Number(m.chats.messages).toLocaleString("en-US")} messages`) +
+    stat(m.letters.after, m.letters.before, "of letter fields read exactly", `${m.letters.letters} test letters, ${Number(m.letters.fields).toLocaleString("en-US")} fields`);
+  $("measured").classList.remove("hidden");
+}
+
+// ---- choosing what to read -------------------------------------------------------------------------
+function refreshTexts() {
+  const k = KINDS[kind];
+  $("drop-title").textContent = k.title;
+  $("drop-hint").textContent = `${k.hint}, up to ${state.max_mb} MB`;
+  $("example-text").textContent = `Use an example ${k.noun}`;
+  const recorded = chosen && chosen.example && !online();
+  $("go").innerHTML = recorded ? "See the reading it made" : esc(k.go);
+  $("go").disabled = !chosen || busy || chosen.size > state.max_mb * 1048576;
+  let tip = "";
+  if (!online()) {
+    tip = kind === "recording"
+      ? "The reading model is offline right now: your recording will still be cut into its screens here, and an example shows a reading it made."
+      : "The reading model is offline right now: an example shows a reading it made.";
+  } else if (kind === "recording") {
+    tip = "A recording is read screen by screen, up to about a minute a screen on a laptop's processor: its screens appear first, then the conversation grows as each one is read.";
+  }
+  $("tip").textContent = tip;
+}
+
+function choose(k) {
+  if (busy) return;
+  kind = k;
+  document.querySelectorAll(".mode").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.kind === k)));
+  $("file").accept = KINDS[k].accept;
+  setFile(null);
+}
+
+function setFile(file, name, example = false) {
+  $("file").value = "";
+  if (previewUrl) URL.revokeObjectURL(previewUrl);
+  previewUrl = null;
+  hideError();
+  chosen = file ? { file, name: name || file.name || "file", size: file.size, example } : null;
+  $("drop-empty").classList.toggle("hidden", !!chosen);
+  $("chosen").classList.toggle("hidden", !chosen);
+  if (chosen) {
+    previewUrl = URL.createObjectURL(file);
+    const video = kind === "recording";
+    $("chosen-thumb").innerHTML = video
+      ? `<video src="${previewUrl}#t=0.1" muted playsinline preload="metadata"></video>`
+      : `<img src="${previewUrl}" alt="">`;
+    $("chosen-name").textContent = chosen.name;
+    const size = () => (example ? '<span class="tag">Example</span> ' : "") + esc(megabytes(chosen.size));
+    $("chosen-size").innerHTML = size();
+    if (video) {
+      const v = $("chosen-thumb").querySelector("video");
+      v.onloadedmetadata = () => { if (isFinite(v.duration)) $("chosen-size").innerHTML = `${size()} · ${Math.round(v.duration)} s`; };
+    }
+    if (chosen.size > state.max_mb * 1048576) showError(`This file is larger than ${state.max_mb} MB.`);
+  }
+  refreshTexts();
+}
+
+document.querySelectorAll(".mode").forEach((b) => (b.onclick = () => choose(b.dataset.kind)));
+$("file").onchange = () => { const f = $("file").files[0]; if (f && !busy) setFile(f, f.name); };
+const drop = $("drop");
+["dragenter", "dragover"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", (e) => { const f = e.dataTransfer && e.dataTransfer.files[0]; if (f && !busy) setFile(f, f.name); });
+
+$("example").onclick = async () => {
+  if (busy) return;
+  $("example").disabled = true;
+  try {
+    const r = await fetch(`/example/${kind}`);
+    if (!r.ok) throw new Error();
+    const name = { letter: "example-letter.jpg", screen: "example-chat.png", recording: "example-chat-recording.mp4" }[kind];
+    setFile(await r.blob(), name, true);
+  } catch (e) {
+    showError("The example could not be loaded. Please try again.");
+  } finally {
+    $("example").disabled = false;
+  }
+};
+
+function showError(text) { $("error").textContent = text; $("error").classList.remove("hidden"); }
+function hideError() { $("error").classList.add("hidden"); }
+
+// ---- while it works ----------------------------------------------------------------------------------
+const STEPS = {
+  recording: [["send", "Upload", "Uploaded"], ["cut", "Cut into screens", "Cut into screens"], ["read", "Read each screen", "Read each screen"], ["join", "Join", "Joined"]],
+  image: [["send", "Upload", "Uploaded"], ["read", "Read", "Read"], ["join", "Done", "Done"]],
+};
+function startProgress() {
+  const steps = kind === "recording" ? STEPS.recording : STEPS.image;
+  $("steps").innerHTML = steps.map(([id, doing, done]) => `<li data-step="${id}" data-doing="${esc(doing)}" data-done="${esc(done)}">${esc(doing)}</li>`).join("");
+  $("steps").classList.remove("hidden");
+  $("shots-box").classList.add("hidden");
+  $("shots").innerHTML = "";
+  $("skipped").classList.add("hidden");
+  $("spin").classList.remove("hidden");
+  $("progress").classList.remove("hidden");
+  const start = Date.now();
+  clearInterval(clock);
+  const tick = () => { const t = Math.floor((Date.now() - start) / 1000); $("clock").textContent = `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; };
+  tick();
+  clock = setInterval(tick, 500);
+  return start;
+}
+// A step's state, and its words: what it does until it is done, then what was done.
+function mark(li, state) {
+  li.className = state;
+  li.textContent = state === "done" ? li.dataset.done : li.dataset.doing;
+}
+function step(now) {
+  let passed = true;
+  document.querySelectorAll("#steps li").forEach((li) => {
+    const id = li.dataset.step;
+    if (id === now) passed = false;
+    mark(li, id === now ? "now" : passed ? "done" : "");
+  });
+}
+function stopProgress(text, lastDone = null) {
+  clearInterval(clock);
+  let passed = true;
+  document.querySelectorAll("#steps li").forEach((li) => {
+    mark(li, passed ? "done" : "");
+    if (li.dataset.step === lastDone) passed = false;
+  });
+  $("spin").classList.add("hidden");
+  $("now-text").textContent = text;
+  $("upload").classList.add("hidden");
+}
+
+function showShots(thumbnails, skipped) {
+  $("shots").innerHTML = thumbnails.map((src, i) =>
+    `<button class="shot wait" type="button" data-i="${i}" aria-label="Screen ${i + 1} of ${thumbnails.length}"><img src="${src}" alt=""><span class="badge" aria-hidden="true"></span><span class="n">${i + 1}</span></button>`).join("");
+  $("shots").querySelectorAll(".shot").forEach((b) => (b.onclick = () => view(b.querySelector("img").src)));
+  $("shots-title").textContent = `${thumbnails.length} screen${thumbnails.length === 1 ? "" : "s"} found`;
+  if (skipped) {
+    $("skipped").textContent = `${skipped} part${skipped === 1 ? "" : "s"} of the recording went by too fast to be read: scroll a little slower next time.`;
+    $("skipped").classList.remove("hidden");
+  }
+  $("shots-box").classList.remove("hidden");
+}
+function markShots(read, reading, final = false) {
+  $("shots").querySelectorAll(".shot").forEach((b, i) => {
+    b.className = `shot ${i < read ? "done" : i === read && reading ? "now" : final ? "" : "wait"}`;
+    b.querySelector(".badge").textContent = i < read ? "✓" : "";
+  });
+  const now = $("shots").querySelector(".shot.now");
+  if (now) now.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
+}
+
+// ---- showing a reading -------------------------------------------------------------------------------
+const initial = (title) => (String(title || "?").trim()[0] || "?").toUpperCase();
+
+function chatHtml(items, more, seenBefore = 0) {
+  let shown = 0;
+  const title = (items.find((i) => i.type === "chat") || {}).title || "Chat";
+  const messages = items.filter((i) => i.type === "message" || i.type === "picture");
+  let body = "";
+  for (const it of items) {
+    if (it.type === "chat") continue;
+    if (it.type === "label") { body += `<div class="day">${esc(it.text)}</div>`; continue; }
+    const side = it.side === "me" ? "me" : "them";
+    const who = it.name ? `<div class="who">${esc(it.name)}</div>` : "";
+    const time = it.time ? `<span class="time">${esc(it.time)}</span>` : "";
+    const text = it.type === "picture" ? "Photo" : esc(it.text);
+    const seen = shown++ < seenBefore ? " seen" : "";
+    body += `<div class="msg ${side}${it.type === "picture" ? " photo" : ""}${seen}">${who}${text}${time}</div>`;
+  }
+  if (more) body += `<div class="more"><span class="spin"></span>${esc(more)}</div>`;
+  return `<div class="chat"><div class="chat-top"><span class="avatar" aria-hidden="true">${esc(initial(title))}</span><span><b>${esc(title)}</b><small>${messages.length} message${messages.length === 1 ? "" : "s"}</small></span></div><div class="chat-body">${body}</div></div>`;
+}
+
+function letterHtml(fields, photo) {
+  const rows = Object.keys(FIELDS).filter((k) => fields && fields[k]).map((k) => `<dt>${FIELDS[k]}</dt><dd>${esc(fields[k])}</dd>`).join("");
+  const figure = photo ? `<figure><button type="button" data-view="${photo}" aria-label="See the letter larger"><img src="${photo}" alt="The letter"></button></figure>` : "";
+  return `<div class="letter${photo ? " with-photo" : ""}">${figure}<dl class="fields">${rows || '<dt>Nothing</dt><dd>No field was read.</dd>'}</dl></div>`;
+}
+
+function asText(r) {
+  if (r.kind === "letter") return Object.keys(FIELDS).filter((k) => r.fields && r.fields[k]).map((k) => `${FIELDS[k]}: ${r.fields[k]}`).join("\n");
+  return (r.conversation || []).map((it) => {
+    if (it.type === "chat") return it.title;
+    if (it.type === "label") return `[${it.text}]`;
+    const who = it.name || (it.side === "me" ? "Me" : "Them");
+    return `${who}${it.time ? ` (${it.time})` : ""}: ${it.type === "picture" ? "[photo]" : it.text}`;
+  }).join("\n");
+}
+
+function tookChips(r) {
+  const s = r.seconds || {};
+  const out = [];
+  if (s.cut !== undefined) out.push(`Cut into ${r.screens} screens in ${seconds(s.cut)}, no model`);
+  if (s.read !== undefined) out.push(`Read in ${seconds(s.read)} (${seconds(s.per_screen)} a screen)`);
+  else if (s.total !== undefined) out.push(`Read in ${seconds(s.total)}`);
+  if (r.device) out.push(device(r.device).replace(/^on /, "On "));
+  return out.length ? `<div class="took">${out.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : "";
+}
+
+function showReading(r, { recorded = false, photo = null, seenBefore = 0 } = {}) {
+  reading = r;
+  const chat = r.kind !== "letter";
+  const banner = recorded
+    ? `<div class="banner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>A recorded reading: the model made it of this same example on ${RECORDED_ON}, ${device(r.device)}. The model is offline now; it reads your own file when it is online.</span></div>`
+    : "";
+  $("result").innerHTML = `
+    <div class="result-head">
+      <h2>${chat ? "The conversation" : "The letter's details"}</h2>
+      <div class="result-tools">
+        <button class="small-btn" type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+        <button class="small-btn" type="button" id="save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14"/></svg><span>JSON</span></button>
+      </div>
+    </div>
+    ${banner}
+    ${chat ? chatHtml(r.conversation || [], "", seenBefore) : letterHtml(r.fields, photo)}
+    ${tookChips(r)}`;
+  $("result").classList.remove("hidden");
+  const fig = $("result").querySelector("[data-view]");
+  if (fig) fig.onclick = () => view(fig.dataset.view);
+  $("copy").onclick = async () => {
+    try { await navigator.clipboard.writeText(asText(r)); $("copy").lastElementChild.textContent = "Copied"; }
+    catch (e) { $("copy").lastElementChild.textContent = "Not allowed"; }
+    setTimeout(() => ($("copy").lastElementChild.textContent = "Copy"), 1800);
+  };
+  $("save").onclick = () => {
+    const data = r.kind === "letter" ? { kind: "letter", fields: r.fields } : { kind: r.kind, conversation: r.conversation };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+    a.download = `cavescribe-${r.kind}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  showAsk(chat ? "chat" : "letter");
+}
+
+let partialRead = -1, partialShown = 0;
+function showPartial(r) {
+  if (r.read === partialRead) return;
+  partialRead = r.read;
+  const before = partialShown;
+  partialShown = (r.partial || []).filter((i) => i.type === "message" || i.type === "picture").length;
+  const more = `Reading screen ${Math.min((r.read || 0) + 1, r.screens)} of ${r.screens}…`;
+  $("result").innerHTML = `<div class="result-head"><h2>The conversation so far</h2><span class="muted" style="font-size:13.5px">${r.read} of ${r.screens} screens read</span></div>${chatHtml(r.partial || [], more, before)}`;
+  $("result").classList.remove("hidden");
+}
+
+function showOffline(r) {
+  const demo = r.demo ? ` <a href="${esc(r.demo)}" target="_blank" rel="noopener">Open the full demo</a>.` : "";
+  const contact = state.contact ? ` To see it read your own file, write to <a href="mailto:${esc(state.contact)}">${esc(state.contact)}</a> and it will be brought online.` : "";
+  const partial = r.partial && r.partial.length ? chatHtml(r.partial) : "";
+  $("result").innerHTML = `
+    ${partial ? `<div class="result-head"><h2>Read before the model went offline</h2></div>${partial}<div style="height:12px"></div>` : ""}
+    <div class="banner warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>The reading model runs on demand, and it is offline right now.${r.kind === "recording" ? " The screens above were cut here without it." : ""}${contact}${demo} Meanwhile, each example shows a reading it made.</span></div>`;
+  $("result").classList.remove("hidden");
+}
+
+// ---- reading -----------------------------------------------------------------------------------------
+// A reading is a job on the server: the file is sent once, then the job is followed every two seconds.
+async function follow(job, onState) {
+  let misses = 0, haveShots = false;
+  for (;;) {
+    await wait(2000);
+    let r;
+    try { r = await fetch(`/job/${job}?thumbnails=${haveShots ? 0 : 1}`, { cache: "no-store" }); }
+    catch (e) { if (++misses > 5) throw new Error("The connection failed. Please try again."); continue; }
+    if (r.status === 404) throw new Error((await r.json()).detail);
+    if (!r.ok) { if (++misses > 5) throw new Error("Something went wrong. Please try again."); continue; }
+    misses = 0;
+    const s = await r.json();
+    if (s.thumbnails) haveShots = true;
+    onState(s);
+    if (s.state === "done" || s.state === "failed") return s;
+  }
+}
+
+function upload(file, name) {
+  return new Promise((resolve, reject) => {
+    const form = new FormData();
+    form.append("file", file, name);
+    form.append("kind", kind);
+    const xhr = new XMLHttpRequest();
+    $("upload").classList.remove("hidden");
+    xhr.upload.onprogress = (e) => { if (e.lengthComputable) $("upload").firstElementChild.style.width = `${(100 * e.loaded) / e.total}%`; };
+    xhr.onload = () => {
+      $("upload").classList.add("hidden");
+      if (xhr.status === 200) return resolve(JSON.parse(xhr.responseText).job);
+      let detail = "";
+      try { detail = JSON.parse(xhr.responseText).detail; } catch (e) { /* not JSON */ }
+      if (xhr.status === 413) detail = `This file is larger than ${state.max_mb} MB.`;
+      reject(new Error(detail || `Something went wrong (${xhr.status}). Please try again.`));
+    };
+    xhr.onerror = () => { $("upload").classList.add("hidden"); reject(new Error("The connection failed. Please try again.")); };
+    xhr.open("POST", "/read");
+    xhr.send(form);
+  });
+}
+
+function saying(s) {
+  const ahead = s.ahead ? ` (${s.ahead} reading${s.ahead > 1 ? "s" : ""} ahead of yours)` : "";
+  if (s.state === "waiting") return "Waiting for its turn…";
+  if (s.state === "cutting") return "Cutting the recording into its screens, no model needed…";
+  if (s.state === "cut") return "Screens found. The model starts reading them…";
+  if (s.state === "reading" && s.kind === "recording") return `Reading screen ${Math.min((s.read || 0) + 1, s.screens)} of ${s.screens}${ahead}…`;
+  if (s.state === "reading") return `Reading the ${KINDS[s.kind].noun}${ahead}…`;
+  return "Working…";
+}
+
+async function showRecorded() {
+  busy = true;
+  refreshTexts();
+  try {
+    const r = await (await fetch(`/example/${kind}/reading`)).json();
+    $("progress").classList.add("hidden");
+    if (r.thumbnails && r.thumbnails.length) {
+      startProgress();
+      $("steps").classList.add("hidden");
+      showShots(r.thumbnails, r.skipped);
+      markShots(r.thumbnails.length, false);
+      stopProgress(`${r.thumbnails.length} screens, all read`);
+      $("clock").textContent = "";
+    }
+    showReading(r, { recorded: true, photo: kind === "letter" ? previewUrl : null });
+    $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) {
+    showError("The recorded reading could not be loaded. Please try again.");
+  } finally {
+    busy = false;
+    refreshTexts();
+  }
+}
+
+$("go").onclick = async () => {
+  if (!chosen || busy) return;
+  if (chosen.example && !online()) return showRecorded();
+  busy = true;
+  hideError();
+  refreshTexts();
+  document.querySelectorAll(".mode, #example, #file").forEach((b) => (b.disabled = true));
+  $("result").classList.add("hidden");
+  $("askcard").classList.add("hidden");
+  $("answer").textContent = "";
+  $("answer").classList.remove("has");
+  const photo = kind === "letter" ? previewUrl : null;
+  partialRead = -1;
+  partialShown = 0;
+  const start = startProgress();
+  step("send");
+  $("now-text").textContent = `Sending the ${KINDS[kind].noun}…`;
+  $("progress").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  try {
+    const job = await upload(chosen.file, chosen.name);
+    let shots = false;
+    const done = await follow(job, (s) => {
+      if (s.thumbnails && !shots) { shots = true; showShots(s.thumbnails, s.skipped); }
+      if (s.state === "done" || s.state === "failed") return;
+      step(s.state === "waiting" ? (kind === "recording" ? "cut" : "read") : s.state === "cutting" ? "cut" : "read");
+      $("now-text").textContent = saying(s);
+      if (shots) markShots(s.read || 0, s.state === "reading");
+      if (s.partial && s.partial.length) showPartial(s);
+    });
+    if (done.state === "failed") throw new Error(`This file could not be read. Is it a ${KINDS[kind].noun}? (Choose the kind above.)`);
+    const total = seconds((Date.now() - start) / 1000);
+    if (done.reader === "offline") {
+      if (shots) markShots(done.read || 0, false, true);
+      stopProgress(kind === "recording" && shots ? `Cut into ${done.screens} screens in ${seconds(done.seconds.cut)}` : "Not read: the model is offline",
+                   kind === "recording" && shots ? (done.read ? "read" : "cut") : "send");
+      showOffline(done);
+      checkModel();
+    } else {
+      if (shots) markShots(done.screens, false);
+      stopProgress(`Done in ${total}`);
+      showReading(done, { photo, seenBefore: partialShown });
+    }
+    $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) {
+    stopProgress("Stopped");
+    $("progress").classList.add("hidden");
+    showError(e.message);
+  } finally {
+    busy = false;
+    document.querySelectorAll(".mode, #example, #file").forEach((b) => (b.disabled = false));
+    refreshTexts();
+  }
+};
+
+// ---- asking ------------------------------------------------------------------------------------------
+function showAsk(which) {
+  $("chips").innerHTML = ASK[which].map((q) => `<button class="chip" type="button">${esc(q)}</button>`).join("");
+  $("chips").querySelectorAll(".chip").forEach((c) => (c.onclick = () => { $("question").value = c.textContent; grow(); ask(); }));
+  $("askcard").classList.remove("hidden");
+}
+
+async function ask() {
+  const question = $("question").value.trim();
+  if (!reading || !question) return;
+  $("ask").disabled = true;
+  $("answer").classList.add("has");
+  $("answer").textContent = "Thinking…";
+  const context = reading.kind === "letter" ? JSON.stringify(reading.fields) : (reading.conversation || []).map((i) => JSON.stringify(i)).join("\n");
+  try {
+    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question, context }) });
+    if (!r.ok) { $("answer").textContent = (await r.json()).detail || "Something went wrong."; return; }
+    const a = await follow((await r.json()).job, (s) => { $("answer").textContent = "Thinking…" + (s.ahead ? ` (${s.ahead} ahead of yours)` : ""); });
+    if (a.state === "failed") $("answer").textContent = "Something went wrong. Please try again.";
+    else if (a.reader === "offline") $("answer").textContent = state.contact
+      ? `The model is offline right now, so it cannot answer. To have it brought online, write to ${state.contact}.`
+      : "The model is offline right now, so it cannot answer.";
+    else $("answer").textContent = `${a.answer}${a.seconds && a.seconds.answer ? `\n(${seconds(a.seconds.answer)})` : ""}`;
+  } catch (e) {
+    $("answer").textContent = e.message;
+  } finally {
+    $("ask").disabled = false;
+  }
+}
+$("ask").onclick = ask;
+const grow = () => { const q = $("question"); q.style.height = "auto"; q.style.height = `${Math.min(180, q.scrollHeight + 2)}px`; };
+$("question").addEventListener("input", grow);
+$("question").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+
+// ---- a larger view -----------------------------------------------------------------------------------
+function view(src) {
+  $("viewer-img").src = src;
+  if ($("viewer").showModal) $("viewer").showModal();
+}
+$("viewer-close").onclick = () => $("viewer").close();
+$("viewer").addEventListener("click", (e) => { if (e.target === $("viewer")) $("viewer").close(); });
+
+choose("letter");
+checkModel();
+setInterval(() => { if (!busy && document.visibilityState === "visible") checkModel(); }, 60000);
+</script>
+</body>
+</html>

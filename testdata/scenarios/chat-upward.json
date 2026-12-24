@@ -1,0 +1,13 @@
+{
+  "name": "chat-upward",
+  "description": "A chat read upward through older messages, from the newest at the bottom.",
+  "seed": 4,
+  "fps": 30,
+  "start": "bottom",
+  "trajectory": [
+    {"pause": 0.7},
+    {"scroll": -1400, "speed": 420}, {"pause": 0.6},
+    {"scroll": -1400, "speed": 420}, {"pause": 0.6},
+    {"scroll": -1000, "speed": 420}, {"pause": 0.7}
+  ]
+}

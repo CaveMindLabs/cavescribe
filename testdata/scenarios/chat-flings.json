@@ -1,0 +1,13 @@
+{
+  "name": "chat-flings",
+  "description": "The same kind of chat read with flings that decelerate, short pauses between them.",
+  "seed": 3,
+  "fps": 30,
+  "trajectory": [
+    {"pause": 0.6},
+    {"fling": 1800, "tau": 0.3}, {"pause": 0.5},
+    {"fling": 2600, "tau": 0.3}, {"pause": 0.5},
+    {"fling": 1500, "tau": 0.3}, {"pause": 0.5},
+    {"fling": 2200, "tau": 0.3}, {"pause": 0.6}
+  ]
+}

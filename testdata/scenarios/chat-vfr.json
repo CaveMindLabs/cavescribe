@@ -1,0 +1,12 @@
+{
+  "name": "chat-vfr",
+  "description": "Variable frame rate, as phone recorders write: no frame while nothing changes (one every 0.5 s), long pauses.",
+  "seed": 10,
+  "fps": 60,
+  "vfr": true,
+  "trajectory": [
+    {"pause": 1.5},
+    {"scroll": 1600, "speed": 500}, {"pause": 2.0},
+    {"scroll": 1600, "speed": 500}, {"pause": 1.5}
+  ]
+}

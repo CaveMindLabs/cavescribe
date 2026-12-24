@@ -1,0 +1,7 @@
+{
+  "name": "chat-continuous",
+  "description": "A chat scrolled slowly and continuously, no pause between screens: the sharpest frame at each needed position must do.",
+  "seed": 2,
+  "fps": 30,
+  "trajectory": [{"pause": 0.5}, {"scroll": 3600, "speed": 260}, {"pause": 0.5}]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "chat-dark",
+  "description": "Dark mode: light text on dark bubbles.",
+  "seed": 11,
+  "theme": "dark",
+  "fps": 30,
+  "trajectory": [
+    {"pause": 0.7},
+    {"scroll": 1500, "speed": 450}, {"pause": 0.6},
+    {"scroll": 1500, "speed": 450}, {"pause": 0.7}
+  ]
+}

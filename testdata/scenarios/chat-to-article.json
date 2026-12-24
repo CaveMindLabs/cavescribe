@@ -1,0 +1,11 @@
+{
+  "name": "chat-to-article",
+  "description": "A conversation that crosses apps: a chat, a slide to a browser article, a slide back to another chat.",
+  "fps": 30,
+  "scenes": [
+    {"app": "chat", "seed": 7, "trajectory": [{"pause": 0.6}, {"scroll": 1300, "speed": 450}, {"pause": 0.6}]},
+    {"app": "article", "seed": 8, "trajectory": [{"pause": 0.6}, {"scroll": 1500, "speed": 450}, {"pause": 0.6}]},
+    {"app": "chat", "seed": 9, "trajectory": [{"pause": 0.6}, {"scroll": 1100, "speed": 450}, {"pause": 0.6}]}
+  ],
+  "transitions": [{"kind": "slide", "duration": 0.35}, {"kind": "slide", "duration": 0.35}]
+}

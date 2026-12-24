@@ -1,0 +1,312 @@
+{
+ "_card": {
+  "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "total_gb": 8.0
+ },
+ "Qwen/Qwen3.5-0.8B": {
+  "four_bit": false,
+  "load_seconds": 9.7,
+  "weights_gb": 1.59,
+  "screen_540x1200": {
+   "prompt_tokens": 729,
+   "seconds_for_128_tokens": 21.44,
+   "peak_gb": 1.72
+  },
+  "screen_720x1600": {
+   "prompt_tokens": 1183,
+   "seconds_for_128_tokens": 7.06,
+   "peak_gb": 1.79
+  },
+  "screen_1080x2400": {
+   "prompt_tokens": 2633,
+   "seconds_for_128_tokens": 7.01,
+   "peak_gb": 2.01
+  },
+  "reading": {
+   "messages": 130,
+   "text_exact": 114,
+   "side_right": 87,
+   "time_right": 105,
+   "predicted": 172,
+   "seconds_per_screen": 25.3,
+   "scored_again": "from the kept answers (their first 2,000 characters)"
+  },
+  "reading_detail": [
+   {
+    "screen": "000.png",
+    "messages": 10,
+    "text_exact": 9,
+    "side_right": 8,
+    "time_right": 8,
+    "predicted": 12,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"Let's meet at the station around seven. No rush, tomorrow morning is fine.\", \"time\": \"09:02\"},\n\t{\"side\": \"them\", \"text\": \"On se retrouve devant la gare à sept heures. Je t'envoie les photos dès que possible.\", \"time\": \"09:03\"},\n\t{\"side\": \"them\", \"text\": \"這個版本的速度快了很多，真的不錯。會議改到下午三點，記得帶筆電。\", \"time\": \"09:03\"},\n\t{\"side\": \"me\", \"text\": \"我等一下再傳照片給你。\", \"time\": \"09:07\"},\n\t{\"side\": \"them\", \"text\": \"Je t'envoie les photos dès que possible. On se retrouve devant la gare à sept heures.\", \"time\": \"09:07\"},\n\t{\"side\": \"them\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:07\"},\n\t{\"side\": \"me\", \"text\": \"今天\", \"time\": \"09:07\"},\n\t{\"side\": \"them\", \"text\": \"On se retrouve devant la gare à sept heures.\", \"time\": \"09:07\"},\n\t{\"side\": \"me\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:09\"},\n\t{\"side\": \"them\", \"text\": \"That sounds good to me.\", \"time\": \"09:12\"},\n\t{\"side\": \"them\", \"text\": \"I will bring the cables and the spare charger. Let's meet at the station around seven. The new model is about twice as fast on the small board.\", \"time\": \"09:15\"},\n\t{\"side\": \"me\", \"text\": \"我等一下再傳照片給你。\", \"time\": \"09:18\"}\n]\n```\n"
+   },
+   {
+    "screen": "001.png",
+    "messages": 9,
+    "text_exact": 8,
+    "side_right": 8,
+    "time_right": 8,
+    "predicted": 24,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"你昨天看到那個結果了嗎？這個版本的速度快了很多，真的不錯。\", \"time\": \"09:14\"},\n\t{\"side\": \"them\", \"text\": \"I pushed the fix, can you check the logs when you have a minute?\", \"time\": \"09:16\"},\n\t{\"side\": \"me\", \"text\": \"Ça marche, à demain alors. Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:21\"},\n\t{\"side\": \"them\", \"text\": \"Let's meet at the station around seven. The new model is about twice as fast on the small board. I pushed the fix, can you check the logs when you have a minute?\", \"time\": \"09:21\"},\n\t{\"side\": \"me\", \"text\": \"No rush, tomorrow morning is fine.\", \"time\": \"09:24\"},\n\t{\"side\": \"them\", \"text\": \"No rush, tomorrow morning is fine.\", \"time\": \"09:24\"},\n\t{\"side\": \"them\", \"text\": \"Let's meet at the station around seven. Let's meet at the station around seven.\", \"time\": \"09:24\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"Mardi\", \"time\": \"09:29\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:26"
+   },
+   {
+    "screen": "002.png",
+    "messages": 12,
+    "text_exact": 11,
+    "side_right": 6,
+    "time_right": 11,
+    "predicted": 22,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"新竹今天的天氣很好，風也不大。\", \"time\": \"09:07\"},\n\t{\"side\": \"them\", \"text\": \"The battery lasted the whole trip, which surprised me.\", \"time\": \"09:08\"},\n\t{\"side\": \"me\", \"text\": \"Let's meet at the station around seven.\", \"time\": \"09:10\"},\n\t{\"side\": \"them\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais. C'est déjà prêt, il reste juste à vérifier les réglages.\", \"time\": \"09:11\"},\n\t{\"side\": \"me\", \"text\": \"The new model is about twice as fast on the small board.\", \"time\": \"09:11\"},\n\t{\"side\": \"me\", \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\", \"time\": \"09:11\"},\n\t{\"side\": \"them\", \"text\": \"That sounds good to me. The new model is about twice as fast on the small board. Did you see the results from yesterday's run?\", \"time\": \"09:12\"},\n\t{\"side\": \"them\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:14\"},\n\t{\"side\": \"me\", \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\", \"time\": \"09:15\"},\n\t{\"side\": \"them\", \"text\": \"Est-ce que tu as reçu mon message d'hier soir ? Je t'envoie les photos dès que possible. Je t'envoie les photos dès que possible.\", \"time\": \"09:17\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"Mardi\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:1"
+   },
+   {
+    "screen": "003.png",
+    "messages": 9,
+    "text_exact": 8,
+    "side_right": 5,
+    "time_right": 8,
+    "predicted": 9,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"我等一下再傳照片給你。\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"Je t'envoie les photos dès que possible.\", \"time\": \"09:26\"},\n\t{\"side\": \"them\", \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\", \"time\": \"09:30\"},\n\t{\"side\": \"them\", \"text\": \"The new model is about twice as fast on the small board.\", \"time\": \"09:31\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。你昨天看到那個結果了嗎？\", \"time\": \"09:38\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:39\"},\n\t{\"side\": \"them\", \"text\": \"Je t'envoie les photos dès que possible.\", \"time\": \"09:42\"},\n\t{\"side\": \"them\", \"text\": \"Ça marche, à demain alors. Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:44\"},\n\t{\"side\": \"me\", \"text\": \"No rush, tomorrow morning is fine. Did you see\", \"time\": \"09:45\"}\n]\n```\n"
+   },
+   {
+    "screen": "004.png",
+    "messages": 11,
+    "text_exact": 11,
+    "side_right": 8,
+    "time_right": 11,
+    "predicted": 27,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"We should test it on a real phone first.\", \"time\": \"09:08\"},\n\t{\"side\": \"them\", \"text\": \"Let's meet at the station around seven. Let's meet at the station around seven.\", \"time\": \"09:11\"},\n\t{\"side\": \"me\", \"text\": \"你昨天看到那個結果了嗎？\", \"time\": \"09:11\"},\n\t{\"side\": \"me\", \"text\": \"新竹今天的天氣很好，風也不大。謝謝你的幫忙，真的很感謝！\", \"time\": \"09:14\"},\n\t{\"side\": \"them\", \"text\": \"On se retrouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:14\"},\n\t{\"side\": \"me\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:16\"},\n\t{\"side\": \"them\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:19\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:19\"},\n\t{\"side\": \"me\", \"text\": \"The battery lasted the whole trip, which surprised me.\", \"time\": \"09:19\"},\n\t{\"side\": \"them\", \"text\": \"Ça marche, à demain alors. On se retrouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:19\"},\n\t{\"side\": \"me\", \"text\": \"我等一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"them\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\"side\": \"me\", \"text\": \"我等待一下再傳照片給你。\", \"time\": \"09:20\"},\n\t{\""
+   },
+   {
+    "screen": "005.png",
+    "messages": 11,
+    "text_exact": 11,
+    "side_right": 9,
+    "time_right": 9,
+    "predicted": 14,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"Let's meet at the station around seven.\", \"time\": \"09:12\"},\n\t{\"side\": \"them\", \"text\": \"你昨天看到那個結果了嗎？新竹今天的天氣很好，風也不大。新竹今天的天氣很好，風也不大。\", \"time\": \"09:15\"},\n\t{\"side\": \"me\", \"text\": \"Monday\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"Ça marche, à demain alors.\", \"time\": \"09:22\"},\n\t{\"side\": \"me\", \"text\": \"新竹今天的天氣很好，風也不大。\", \"time\": \"09:19\"},\n\t{\"side\": \"them\", \"text\": \"On se retrouve devant la gare à sept heures.\", \"time\": \"09:25\"},\n\t{\"side\": \"me\", \"text\": \"Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:27\"},\n\t{\"side\": \"them\", \"text\": \"That sounds good to me.\", \"time\": \"09:29\"},\n\t{\"side\": \"me\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:31\"},\n\t{\"side\": \"them\", \"text\": \"Ça marche, à demain alors.\", \"time\": \"09:34\"},\n\t{\"side\": \"me\", \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\", \"time\": \"09:35\"},\n\t{\"side\": \"them\", \"text\": \"晚上要不要一起吃飯？會議改到下午三點，記得帶筆電。\", \"time\": \"09:35\"},\n\t{\"side\": \"me\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:35\"},\n\t{\"side\": \"them\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:35\"}\n]\n```\n"
+   },
+   {
+    "screen": "006.png",
+    "messages": 11,
+    "text_exact": 5,
+    "side_right": 3,
+    "time_right": 5,
+    "predicted": 6,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"No rush, tomorrow morning is fine.\", \"time\": \"09:14\"},\n\t{\"side\": \"them\", \"text\": \"我等一下再傳照片給你。\", \"time\": \"09:19\"},\n\t{\"side\": \"me\", \"text\": \"Can you send me the slides before the meeting? Did you see the results from yesterday's run?\", \"time\": \"09:27\"},\n\t{\"side\": \"them\", \"text\": \"Let's meet at the station around seven. Did you see the results from yesterday's run?\", \"time\": \"09:29\"},\n\t{\"side\": \"me\", \"text\": \"謝謝你的幫忙，真的很感謝！\", \"time\": \"09:31\"},\n\t{\"side\": \"them\", \"text\": \"我們明天早上九點在車站見面。新竹今天的天氣很好\", \"time\": \"09:31\"}\n]\n```\n"
+   },
+   {
+    "screen": "007.png",
+    "messages": 12,
+    "text_exact": 11,
+    "side_right": 9,
+    "time_right": 7,
+    "predicted": 11,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:15\"},\n\t{\"side\": \"them\", \"text\": \"I will bring the cables and the spare charger. The new model is about twice as fast on the small board. That sounds good to me.\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:19\"},\n\t{\"side\": \"them\", \"text\": \"Did you see the results from yesterday's run?\", \"time\": \"09:22\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。會議改到下午三點，記得帶筆電。\", \"time\": \"09:25\"},\n\t{\"side\": \"me\", \"text\": \"Let's meet at the station around seven. The battery lasted the whole trip, which surprised me. The new model is about twice as fast on the small board.\", \"time\": \"09:28\"},\n\t{\"side\": \"them\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais. C'est déjà prêt, il reste juste à vérifier les réglages.\", \"time\": \"09:29\"},\n\t{\"side\": \"me\", \"text\": \"謝謝你的幫忙，真的很感謝！\", \"time\": \"09:29\"},\n\t{\"side\": \"them\", \"text\": \"I pushed the fix, can you check the logs when you have a minute?\", \"time\": \"09:31\"},\n\t{\"side\": \"them\", \"text\": \"Je t'envoie les photos dès que possible. Le train arrive à dix-huit heures, je t'appelle en arrivant.\", \"time\": \"09:32\"},\n\t{\"side\": \"me\", \"text\": \"Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:33\"}\n]\n```\n"
+   },
+   {
+    "screen": "008.png",
+    "messages": 13,
+    "text_exact": 11,
+    "side_right": 8,
+    "time_right": 11,
+    "predicted": 13,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"We should test it on a real phone first. That sounds good to me.\", \"time\": \"09:10\"},\n\t{\"side\": \"them\", \"text\": \"新竹今天的天氣很好，風也不大。\", \"time\": \"09:13\"},\n\t{\"side\": \"them\", \"text\": \"On se retrouve devant la gare à sept heures.\", \"time\": \"09:15\"},\n\t{\"side\": \"me\", \"text\": \"Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:16\"},\n\t{\"side\": \"them\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:16\"},\n\t{\"side\": \"me\", \"text\": \"Can you send me the slides before the meeting?\", \"time\": \"09:19\"},\n\t{\"side\": \"them\", \"text\": \"今天\", \"time\": \"09:19\"},\n\t{\"side\": \"me\", \"text\": \"我等一下再傳照片給你。你昨天看到那個結果了嗎？晚上要不要一起吃飯？\", \"time\": \"09:23\"},\n\t{\"side\": \"them\", \"text\": \"Let's meet at the station around seven. The battery lasted the whole trip, which surprised me. The battery lasted the whole trip, which surprised me.\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"That sounds good to me.\", \"time\": \"09:27\"},\n\t{\"side\": \"them\", \"text\": \"Can you send me the slides before the meeting?\", \"time\": \"09:30\"},\n\t{\"side\": \"me\", \"text\": \"I will bring the cables and the spare charger.\", \"time\": \"09:30\"},\n\t{\"side\": \"them\", \"text\": \"你昨天看到那個結果了嗎？\", \"time\": \"09:30\"}\n]\n```\n"
+   },
+   {
+    "screen": "009.png",
+    "messages": 8,
+    "text_exact": 8,
+    "side_right": 4,
+    "time_right": 8,
+    "predicted": 10,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"C'est déjà prêt, il reste juste à vérifier les réglages. C'est déjà prêt, il reste juste à vérifier les réglages.\", \"time\": \"09:15\"},\n\t{\"side\": \"them\", \"text\": \"Can you send me the slides before the meeting?\", \"time\": \"09:18\"},\n\t{\"side\": \"me\", \"text\": \"The new model is about twice as fast on the small board. We should test it on a real phone first.\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"Mardi\", \"time\": \"09:21\"},\n\t{\"side\": \"me\", \"text\": \"I will bring the cables and the spare charger.\", \"time\": \"09:21\"},\n\t{\"side\": \"them\", \"text\": \"你昨天看到那個結果了嗎？晚上要不要一起吃飯？新竹今天的天氣很好，風也不大。\", \"time\": \"09:24\"},\n\t{\"side\": \"me\", \"text\": \"I will bring the cables and the spare charger.\", \"time\": \"09:27\"},\n\t{\"side\": \"them\", \"text\": \"我們明天早上九點在車站見面。\", \"time\": \"09:29\"},\n\t{\"side\": \"me\", \"text\": \"No rush, tomorrow morning is fine. I pushed the fix, can you check the logs when you have a minute?\", \"time\": \"09:29\"},\n\t{\"side\": \"them\", \"text\": \"09:31\", \"time\": \"09:31\"}\n]\n```\n"
+   },
+   {
+    "screen": "010.png",
+    "messages": 14,
+    "text_exact": 11,
+    "side_right": 9,
+    "time_right": 9,
+    "predicted": 13,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"晚上要不要一起吃饭？\", \"time\": \"09:07\"},\n\t{\"side\": \"them\", \"text\": \"Est-ce que tu as reçu mon message d'hier soir ? Je t'envoie les photos dès que possible.\", \"time\": \"09:09\"},\n\t{\"side\": \"them\", \"text\": \"Did you see the results from yesterday's run?\", \"time\": \"09:12\"},\n\t{\"side\": \"them\", \"text\": \"Did you see the results from yesterday's run?\", \"time\": \"09:14\"},\n\t{\"side\": \"them\", \"text\": \"That sounds good to me.\", \"time\": \"09:16\"},\n\t{\"side\": \"me\", \"text\": \"I will bring the cables and the spare charger.\", \"time\": \"09:21\"},\n\t{\"side\": \"me\", \"text\": \"新竹今天的天氣很好，風也不大。晚上要不要一起吃飯？我等一下再傳照片給你。\", \"time\": \"09:23\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。會議改到下午三點，記得帶筆電。\", \"time\": \"09:26\"},\n\t{\"side\": \"me\", \"text\": \"Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:29\"},\n\t{\"side\": \"me\", \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\", \"time\": \"09:31\"},\n\t{\"side\": \"them\", \"text\": \"Très bien, merci beaucoup pour ton aide !\", \"time\": \"09:36\"},\n\t{\"side\": \"them\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:37\"},\n\t{\"side\": \"me\", \"text\": \"這個版本的速度快了很多，真的不錯。\", \"time\": \"09:39\"}\n]\n```\n"
+   },
+   {
+    "screen": "011.png",
+    "messages": 10,
+    "text_exact": 10,
+    "side_right": 10,
+    "time_right": 10,
+    "predicted": 11,
+    "answer": "```json\n[\n\t{\"side\": \"me\", \"text\": \"On se retrouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide ! Est-ce que tu as reçu mon message d'hier soir ?\", \"time\": \"09:18\"},\n\t{\"side\": \"them\", \"text\": \"C'est déjà prêt, il reste juste à vérifier les réglages.\", \"time\": \"09:19\"},\n\t{\"side\": \"them\", \"text\": \"Est-ce que tu as reçu mon message d'hier soir ? Il faudra prévoir un peu plus de temps pour les essais.\", \"time\": \"09:22\"},\n\t{\"side\": \"them\", \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\", \"time\": \"09:22\"},\n\t{\"side\": \"them\", \"text\": \"Let's meet at the station around seven.\", \"time\": \"09:24\"},\n\t{\"side\": \"me\", \"text\": \"會議改到下午三點，記得帶筆電。\", \"time\": \"09:25\"},\n\t{\"side\": \"me\", \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\", \"time\": \"09:27\"},\n\t{\"side\": \"them\", \"text\": \"The battery lasted the whole trip, which surprised me. Did you see the results from yesterday's run? I will bring the cables and the spare charger.\", \"time\": \"09:27\"},\n\t{\"side\": \"them\", \"text\": \"我等一下再傳照片給你。\", \"time\": \"09:29\"},\n\t{\"side\": \"me\", \"text\": \"謝謝你的幫忙，真的很感謝！\", \"time\": \"09:32\"},\n\t{\"side\": \"them\", \"text\": \"晚上要不要一起吃飯？我們明天早上九點在東站見面\", \"time\": \"09:32\"}\n]\n```\n"
+   }
+  ],
+  "train_step_540x1200": {
+   "fits": true,
+   "tokens": 1092,
+   "seconds": 1.74,
+   "peak_gb": 4.73,
+   "loss": 0.069
+  },
+  "train_step_720x1600": {
+   "fits": true,
+   "tokens": 1546,
+   "seconds": 8.05,
+   "peak_gb": 6.03,
+   "loss": 0.067
+  }
+ },
+ "Qwen/Qwen3.5-2B": {
+  "four_bit": false,
+  "load_seconds": 9.9,
+  "weights_gb": 4.12,
+  "screen_540x1200": {
+   "prompt_tokens": 729,
+   "seconds_for_128_tokens": 11.27,
+   "peak_gb": 4.27
+  },
+  "screen_720x1600": {
+   "prompt_tokens": 1183,
+   "seconds_for_128_tokens": 6.44,
+   "peak_gb": 4.34
+  },
+  "screen_1080x2400": {
+   "prompt_tokens": 2633,
+   "seconds_for_128_tokens": 7.59,
+   "peak_gb": 4.59
+  },
+  "reading": {
+   "messages": 130,
+   "text_exact": 36,
+   "side_right": 26,
+   "time_right": 34,
+   "predicted": 41,
+   "seconds_per_screen": 11.2,
+   "scored_again": "from the kept answers (their first 2,000 characters)"
+  },
+  "reading_detail": [
+   {
+    "screen": "000.png",
+    "messages": 10,
+    "text_exact": 0,
+    "side_right": 0,
+    "time_right": 0,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"Let's meet at the station around seven. No rush, tomorrow morning is fine.\",\n  \"time\": \"09:02\"\n}\n```\n"
+   },
+   {
+    "screen": "001.png",
+    "messages": 9,
+    "text_exact": 0,
+    "side_right": 0,
+    "time_right": 0,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"you send me the slides before the meeting?\",\n  \"time\": \"09:12\"\n}\n```\n"
+   },
+   {
+    "screen": "002.png",
+    "messages": 12,
+    "text_exact": 12,
+    "side_right": 11,
+    "time_right": 12,
+    "predicted": 12,
+    "answer": "```json\n[\n  {\n    \"side\": \"them\",\n    \"text\": \"我們明天早上九點在車站見面。\",\n    \"time\": \"09:07\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"新竹今天的天氣很好，風也不大。\",\n    \"time\": \"09:07\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"The battery lasted the whole trip, which surprised me.\",\n    \"time\": \"09:08\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"Let's meet at the station around seven.\",\n    \"time\": \"09:10\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Il faudra prévoir un peu plus de temps pour les essais. C'est déjà prêt, il reste juste à vérifier les réglages.\",\n    \"time\": \"09:11\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"The new model is about twice as fast on the small board.\",\n    \"time\": \"09:11\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\",\n    \"time\": \"09:11\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"That sounds good to me. The new model is about twice as fast on the small board. Did you see the results from yesterday's run?\",\n    \"time\": \"09:12\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Il faudra prévoir un peu plus de temps pour les essais.\",\n    \"time\": \"09:14\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\",\n    \"time\": \"09:15\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Est-ce que tu as reçu mon message d'hier soir ? Je t'envoie les photos dès que possible. Je t'envoie les photos dès que possible.\",\n    \"time\": \"09:17\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"這個版本的速度快了很多，真的不錯。\",\n    \"time\": \"09:18\"\n  }\n]\n```\n"
+   },
+   {
+    "screen": "003.png",
+    "messages": 9,
+    "text_exact": 9,
+    "side_right": 4,
+    "time_right": 9,
+    "predicted": 10,
+    "answer": "```json\n[\n    {\n        \"side\": \"them\",\n        \"text\": \"我等一下再傳照片給你。\",\n        \"time\": \"09:26\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"Je t'envoie les photos dès que possible.\",\n        \"time\": \"09:26\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\",\n        \"time\": \"09:30\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"The new model is about twice as fast on the small board.\",\n        \"time\": \"09:31\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"C'est déjà prêt, il reste juste à vérifier les réglages.\",\n        \"time\": \"09:37\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"會議改到下午三點，記得帶筆電。你昨天看到那個結果了嗎？\",\n        \"time\": \"09:38\"\n    },\n    {\n        \"side\": \"me\",\n        \"text\": \"這個版本的速度快了很多，真的不錯。\",\n        \"time\": \"09:39\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"Je t'envoie les photos dès que possible.\",\n        \"time\": \"09:42\"\n    },\n    {\n        \"side\": \"them\",\n        \"text\": \"Ça marche, à demain alors. Très bien, merci beaucoup pour ton aide !\",\n        \"time\": \"09:44\"\n    },\n    {\n        \"side\": \"me\",\n        \"text\": \"No rush, tomorrow morning is fine. Did you see\",\n        \"time\": \"09:45\"\n    }\n]\n```\n"
+   },
+   {
+    "screen": "004.png",
+    "messages": 11,
+    "text_exact": 1,
+    "side_right": 1,
+    "time_right": 1,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"We should test it on a real phone first.\",\n  \"time\": \"09:08\"\n}\n```\n"
+   },
+   {
+    "screen": "005.png",
+    "messages": 11,
+    "text_exact": 1,
+    "side_right": 0,
+    "time_right": 0,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"Let's meet at the station around seven.\",\n  \"time\": \"09:12\"\n}\n```\n"
+   },
+   {
+    "screen": "006.png",
+    "messages": 11,
+    "text_exact": 1,
+    "side_right": 1,
+    "time_right": 0,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"Did you see the results from yesterday's run?\",\n  \"time\": \"09:10\"\n}\n```\n"
+   },
+   {
+    "screen": "007.png",
+    "messages": 12,
+    "text_exact": 1,
+    "side_right": 1,
+    "time_right": 1,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"我們明天早上九點在車站見面。\",\n  \"time\": \"09:18\"\n}\n```\n"
+   },
+   {
+    "screen": "008.png",
+    "messages": 13,
+    "text_exact": 1,
+    "side_right": 1,
+    "time_right": 1,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\",\n  \"time\": \"09:08\"\n}\n```\n"
+   },
+   {
+    "screen": "009.png",
+    "messages": 8,
+    "text_exact": 0,
+    "side_right": 0,
+    "time_right": 0,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"On se retrouve devant la gare à sept heures.\",\n  \"time\": \"09:13\"\n}\n```\n"
+   },
+   {
+    "screen": "010.png",
+    "messages": 14,
+    "text_exact": 0,
+    "side_right": 0,
+    "time_right": 0,
+    "predicted": 1,
+    "answer": "```json\n{\n  \"side\": \"them\",\n  \"text\": \"09:07\",\n  \"time\": \"09:07\",\n  \"side\": \"them\",\n  \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\\nJe t'envoie les photos dès que possible.\",\n  \"time\": \"09:09\",\n  \"side\": \"them\",\n  \"text\": \"Did you see the results from yesterday's run?\",\n  \"time\": \"09:12\",\n  \"side\": \"them\",\n  \"text\": \"Did you see the results from yesterday's run?\",\n  \"time\": \"09:16\",\n  \"side\": \"them\",\n  \"text\": \"That sounds good to me.\",\n  \"time\": \"09:18\",\n  \"side\": \"them\",\n  \"text\": \"Monday\",\n  \"side\": \"them\",\n  \"text\": \"09:21\",\n  \"side\": \"them\",\n  \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\",\n  \"time\": \"09:21\",\n  \"side\": \"them\",\n  \"text\": \"I will bring the cables and the spare charger.\",\n  \"time\": \"09:22\",\n  \"side\": \"them\",\n  \"text\": \"新竹今天的天氣很好，風也不大。晚上要不要一起吃飯？我等一下再傳照片給你。\",\n  \"time\": \"09:23\",\n  \"side\": \"them\",\n  \"text\": \"會議改到下午三點，記得帶筆電。會議改到下午三點，記得帶筆電。\",\n  \"time\": \"09:26\",\n  \"side\": \"them\",\n  \"text\": \"Très bien, merci beaucoup pour ton aide !\",\n  \"time\": \"09:29\",\n  \"side\": \"them\",\n  \"text\": \"09:31\",\n  \"side\": \"them\",\n  \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\",\n  \"time\": \"09:31\",\n  \"side\": \"them\",\n  \"text\": \"09:33\",\n  \"side\": \"them\",\n  \"text\": \"Très bien, merci beaucoup pour ton aide !\",\n  \"time\": \"09:36\",\n  \"side\": \"them\",\n  \"text\": \"09:37\",\n  \"side\": \"them\",\n  \"text\": \"會議改到下午三點，記得帶筆電。\",\n  \"time\": \"09:37\",\n  \"side\": \"them\",\n  \"text\": \"09:37\",\n  \"side\": \"them\",\n  \"text\": \"這個版本的速度快了很多，真的不錯。\",\n  \"time\": \"09:37\"\n}\n```\n"
+   },
+   {
+    "screen": "011.png",
+    "messages": 10,
+    "text_exact": 10,
+    "side_right": 7,
+    "time_right": 10,
+    "predicted": 10,
+    "answer": "```json\n[\n  {\n    \"side\": \"them\",\n    \"text\": \"On se retrouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide ! Est-ce que tu as reçu mon message d'hier soir ?\",\n    \"time\": \"09:18\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"C'est déjà prêt, il reste juste à vérifier les réglages.\",\n    \"time\": \"09:19\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Est-ce que tu as reçu mon message d'hier soir ? Il faudra prévoir un peu plus de temps pour les essais.\",\n    \"time\": \"09:22\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Est-ce que tu as reçu mon message d'hier soir ?\",\n    \"time\": \"09:22\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Let's meet at the station around seven.\",\n    \"time\": \"09:24\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"會議改到下午三點，記得帶筆電。\",\n    \"time\": \"09:25\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"Le train arrive à dix-huit heures, je t'appelle en arrivant.\",\n    \"time\": \"09:27\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"The battery lasted the whole trip, which surprised me. Did you see the results from yesterday's run? I will bring the cables and the spare charger.\",\n    \"time\": \"09:27\"\n  },\n  {\n    \"side\": \"them\",\n    \"text\": \"我等一下再傳照片給你。\",\n    \"time\": \"09:29\"\n  },\n  {\n    \"side\": \"me\",\n    \"text\": \"謝謝你的幫忙，真的很感謝！\",\n    \"time\": \"09:32\"\n  }\n]\n```\n"
+   }
+  ],
+  "train_step_540x1200": {
+   "fits": true,
+   "tokens": 1092,
+   "seconds": 3.2,
+   "peak_gb": 7.35,
+   "loss": 0.07
+  },
+  "train_step_720x1600": {
+   "fits": true,
+   "tokens": 1546,
+   "seconds": 10.07,
+   "peak_gb": 8.66,
+   "loss": 0.066
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# The fast kernels of Qwen3.5's linear-attention layers (Triton, compiled on the card at first use;
+# without them transformers falls back to a slow reference in plain PyTorch: the first look's
+# warning). Pure Python wheels; they declare transformers>=5.6.2,<6 (PyPI, read 2026-12-18).
+flash-linear-attention==0.6.1
+fla-core==0.6.1

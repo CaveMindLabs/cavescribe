@@ -1,0 +1,12 @@
+{
+  "name": "chat-overlay",
+  "description": "A slow scroll under a floating button that stays still on the screen (a recorder's control or an app's button).",
+  "seed": 6,
+  "fps": 30,
+  "overlays": [{"x": 450, "y": 860, "w": 64, "h": 64, "shape": "circle", "color": [220, 60, 60]}],
+  "trajectory": [
+    {"pause": 0.7},
+    {"scroll": 1400, "speed": 420}, {"pause": 0.6},
+    {"scroll": 1400, "speed": 420}, {"pause": 0.7}
+  ]
+}

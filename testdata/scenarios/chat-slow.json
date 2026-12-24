@@ -1,0 +1,13 @@
+{
+  "name": "chat-slow",
+  "description": "A chat scrolled slowly from top to bottom, a pause after each screen; the status bar's clock changes once.",
+  "seed": 1,
+  "fps": 30,
+  "clock_change_at": 5.0,
+  "trajectory": [
+    {"pause": 0.8},
+    {"scroll": 1500, "speed": 450}, {"pause": 0.7},
+    {"scroll": 1500, "speed": 450}, {"pause": 0.7},
+    {"scroll": 1200, "speed": 450}, {"pause": 0.8}
+  ]
+}

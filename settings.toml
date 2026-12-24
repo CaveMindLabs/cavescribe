@@ -1,0 +1,54 @@
+# Every choice of Cavescribe's model work, in one place. Revisions pinned: a base model's files never
+# change under us.
+
+[base]
+# The candidates, smallest first: Qwen3.5 (Apache 2.0; images and video), on the Hub since
+# 2026-02-27/28; revisions read 2026-12-18.
+candidates = [
+  { name = "Qwen/Qwen3.5-0.8B", revision = "2fc06364715b967f1860aea9cf38778875588b17" },
+  { name = "Qwen/Qwen3.5-2B",   revision = "15852e8c16360a2fea060d615a32b45270f8a8fc" },
+  { name = "Qwen/Qwen3.5-4B",   revision = "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a" },
+]
+
+[text]
+# The sentences the chat screens carry: Amazon's MASSIVE (CC BY 4.0), the same people's requests in
+# English, French and Taiwan's Chinese; each split of the examples draws from its own part.
+name = "AmazonScience/massive"
+revision = "ed58ac423a2f4121720918bf5301577edce4ffd3"
+
+[factory]
+# How many examples each split holds (python -m factory.build all).
+chats = { train = 6000, dev = 300, test = 500 }
+letters = { train = 3000, dev = 200, test = 300 }
+
+[train]
+base = "Qwen/Qwen3.5-0.8B"   # the first look: one training step fits the card (2B spills past it)
+max_pixels = 648000          # 540 x 1200: about 650 image tokens a screen; a step took 4.7 GB in the first look
+chats = 6000                 # the published run: every example drawn (a first run took half of each)
+letters = 3000
+epochs = 1
+rank = 16
+alpha = 32
+dropout = 0.0
+lr = 2e-4
+warmup = 0.03
+accumulate = 8               # one example at a time (pictures differ in size), a step every 8
+seed = 17
+log_every = 40
+save_every = 400             # a run that stopped goes on from here (--resume)
+
+[evaluate]
+count = 100                  # the first 100 of each kind's part: a chat screen takes about 25 s on a laptop's card
+new_tokens = { chat = 700, letter = 250 }
+
+[probe]
+# Phone screens measured: width x height in pixels.
+screens = [[540, 1200], [720, 1600], [1080, 2400]]
+new_tokens = 256
+
+[publish]
+# The trained adapter on Hugging Face. python -m cavescribe.fetch brings it, at this exact version, into
+# /store/runs/published.
+owner = "CaveMindLabs"
+model = "cavescribe"
+revision = "5da76202926d837616ffebf91c3b2498344f49ce"

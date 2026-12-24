@@ -1,0 +1,12 @@
+{
+  "name": "chat-back-and-forth",
+  "description": "Down, back up over content already seen, then down past it: content seen several times is covered once.",
+  "seed": 5,
+  "fps": 30,
+  "trajectory": [
+    {"pause": 0.6},
+    {"scroll": 2200, "speed": 480}, {"pause": 0.5},
+    {"scroll": -1300, "speed": 480}, {"pause": 0.5},
+    {"scroll": 2600, "speed": 480}, {"pause": 0.6}
+  ]
+}

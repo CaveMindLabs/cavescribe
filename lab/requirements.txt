@@ -1,0 +1,8 @@
+# The exact versions the published results were made with.
+torch==2.15.0
+transformers==5.27.1
+peft==0.22.0
+bitsandbytes==0.51.0
+accelerate==1.16.0
+datasets==5.2.0
+huggingface-hub==2.7.0

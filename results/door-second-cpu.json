@@ -1,0 +1,4351 @@
+{
+ "run": "runs/second",
+ "recordings": {
+  "chat-back-and-forth": {
+   "screens": 6,
+   "seconds": 242.7,
+   "messages": 30,
+   "predicted_messages": 30,
+   "text_exact": 29,
+   "side_right": 29,
+   "with_time": 30,
+   "time_right": 29,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 2,
+   "labels_right": 2,
+   "pictures": 5,
+   "pictures_found": 5,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 3,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Mardi"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "你昨天看到那個結果了嗎？會議改到下午三點，記得帶筆電。謝謝你的幫忙，真的很感謝！",
+     "time": "09:04"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "No rush, tomorrow morning is fine. The new model is about twice as fast on the small board.",
+     "time": "09:04"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Let's meet at the station around seven. The new model is about twice as fast on the small board.",
+     "time": "09:05"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:06"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures.",
+     "time": "09:07"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "新竹今天的天氣很好，風也不大。",
+     "time": "09:08"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "09:09"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我們明天早上九點在車站見面。",
+     "time": "09:09"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "We should test it on a real phone first. Let's meet at the station around seven.",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The battery lasted the whole trip, which surprised me. Can you send me the slides before the meeting? The battery lasted the whole trip, which surprised me.",
+     "time": "09:14"
+    },
+    {
+     "type": "label",
+     "text": "Yesterday"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:15"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:17"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The new model is about twice as fast on the small board. I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:19"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我們明天早上九點在車站見面。我等一下再傳照片給你。晚上要不要一起吃飯？",
+     "time": "09:20"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:21"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:27"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:28"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:31"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The battery lasted the whole trip, which surprised me.",
+     "time": "09:34"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "We should test it on a real phone first.",
+     "time": "09:37"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:39"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:41"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:43"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？",
+     "time": "09:46"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Can you send me the slides before the meeting? Can you send me the slides before the meeting?",
+     "time": "09:49"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:51"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "09:54"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "09:55"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:56"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "謝謝你的幫忙，真的很感謝！",
+     "time": "09:58"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "10:01"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Très bien, merci beaucoup pour ton aide ! Je t'envoie les photos dès que possible. C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "10:03"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The battery lasted the whole trip, which surprised me. I will bring the cables and the spare charger. We should test it on a real phone first.",
+     "time": "10:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "新竹今天的天氣很好，風也不大。",
+     "time": "10:07"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Mardi"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？會議改到下午三點，記得帶筆電。謝謝你的幫忙，真的很感謝！",
+      "time": "09:04"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine. The new model is about twice as fast on the small board.",
+      "time": "09:04"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Let's meet at the station around seven. The new model is about twice as fast on the small board.",
+      "time": "09:05"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:06"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures.",
+      "time": "09:07"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "新竹今天的天氣很好，風也不大。",
+      "time": "09:08"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:09"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:09"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:09"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "We should test it on a real phone first. Let's meet at the station around seven.",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The battery lasted the whole trip, which surprised me. Can you send me the slides before the meeting? The battery lasted the whole trip, which surprised me.",
+      "time": "09:14"
+     },
+     {
+      "type": "label",
+      "text": "Yesterday"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:15"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:17"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The new model is about twice as fast on the small board. I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:19"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我們明天早上九點在車站見面。我等一下再傳照片給你。晚上要不要一起吃飯？",
+      "time": "09:20"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:21"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:27"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:28"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:31"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The battery lasted the whole trip, which surprised me.",
+      "time": "09:34"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "We should test it on a real phone first.",
+      "time": "09:37"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:39"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:41"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:43"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "09:46"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting? Can you send me the slides before the meeting?",
+      "time": "09:49"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:51"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:54"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:55"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:56"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "謝謝你的幫忙，真的很感謝！",
+      "time": "09:58"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "10:01"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:55"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:56"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "謝謝你的幫忙，真的很感謝！",
+      "time": "09:58"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "10:01"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Très bien, merci beaucoup pour ton aide ! Je t'envoie les photos dès que possible. C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "10:03"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The battery lasted the whole trip, which surprised me. I will bring the cables and the spare charger. We should test it on a real phone first.",
+      "time": "10:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "新竹今天的天氣很好，風也不大。",
+      "time": "10:07"
+     }
+    ]
+   ]
+  },
+  "chat-continuous": {
+   "screens": 6,
+   "seconds": 217.6,
+   "messages": 30,
+   "predicted_messages": 30,
+   "text_exact": 27,
+   "side_right": 27,
+   "with_time": 30,
+   "time_right": 27,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 4,
+   "labels_right": 4,
+   "pictures": 5,
+   "pictures_found": 5,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 4,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Yesterday"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我等一下再傳照片給你。",
+     "time": "09:04"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？會議改到下午三點，記得帶筆電。",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Ça marche, à demain alors. C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "No rush, tomorrow morning is fine.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Je t'envoie les photos dès que possible. Je t'envoie les photos dès que possible.",
+     "time": "09:06"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "On se trouve devant la gare à sept heures. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:09"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Je t'envoie les photos dès que possible. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:11"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "That sounds good to me. We should test it on a real phone first. That sounds good to me.",
+     "time": "09:13"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "No rush, tomorrow morning is fine. Can you send me the slides before the meeting?",
+     "time": "09:16"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:18"
+    },
+    {
+     "type": "label",
+     "text": "Mardi"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "09:18"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven.",
+     "time": "09:18"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Très bien, merci beaucoup pour ton aide !",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Il faudra prévoir un peu plus de temps pour les essais. On se trouve devant la gare à sept heures.",
+     "time": "09:18"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "That sounds good to me.",
+     "time": "09:21"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:22"
+    },
+    {
+     "type": "label",
+     "text": "星期三"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The new model is about twice as fast on the small board. That sounds good to me.",
+     "time": "09:22"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:24"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:25"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "On se trouve devant la gare à sept heures.",
+     "time": "09:28"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "No rush, tomorrow morning is fine. I will bring the cables and the spare charger.",
+     "time": "09:28"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "晚上要不要一起吃飯？",
+     "time": "09:31"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我們明天早上九點在車站見面。我們明天早上九點在車站見面。",
+     "time": "09:33"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "We should test it on a real phone first. We should test it on a real phone first.",
+     "time": "09:33"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:35"
+    },
+    {
+     "type": "label",
+     "text": "Monday"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "09:37"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:37"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "We should test it on a real phone first. Did you see the results from yesterday's run? We should test it on a real phone first.",
+     "time": "09:38"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. Ça marche, à demain alors.",
+     "time": "09:39"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I will bring the cables and the spare charger. That sounds good to me.",
+     "time": "09:41"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Yesterday"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我等一下再傳照片給你。",
+      "time": "09:04"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？會議改到下午三點，記得帶筆電。",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Ça marche, à demain alors. C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible. Je t'envoie les photos dès que possible.",
+      "time": "09:06"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "On se trouve devant la gare à sept heures. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:09"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:11"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "That sounds good to me. We should test it on a real phone first. That sounds good to me.",
+      "time": "09:13"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine. Can you send me the slides before the meeting?",
+      "time": "09:16"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:18"
+     },
+     {
+      "type": "label",
+      "text": "Mardi"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:18"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven.",
+      "time": "09:18"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Très bien, merci beaucoup pour ton aide !",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Il faudra prévoir un peu plus de temps pour les essais. On se trouve devant la gare à sept heures.",
+      "time": "09:18"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "That sounds good to me.",
+      "time": "09:21"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:22"
+     },
+     {
+      "type": "label",
+      "text": "星期三"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The new model is about twice as fast on the small board. That sounds good to me.",
+      "time": "09:22"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:24"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:25"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "On se trouve devant la gare à sept heures.",
+      "time": "09:28"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "No rush, tomorrow morning is fine. I will bring the cables and the spare charger.",
+      "time": "09:28"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "晚上要不要一起吃飯？",
+      "time": "09:31"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我們明天早上九點在車站見面。我們明天早上九點在車站見面。",
+      "time": "09:33"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "We should test it on a real phone first. We should test it on a real phone first.",
+      "time": "09:33"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:35"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:37"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:37"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:37"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:37"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "We should test it on a real phone first. Did you see the results from yesterday's run? We should test it on a real phone first.",
+      "time": "09:38"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. Ça marche, à demain alors.",
+      "time": "09:39"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I will bring the cables and the spare charger. That sounds good to me.",
+      "time": "09:41"
+     }
+    ]
+   ]
+  },
+  "chat-dark": {
+   "screens": 5,
+   "seconds": 211.2,
+   "messages": 25,
+   "predicted_messages": 24,
+   "text_exact": 24,
+   "side_right": 24,
+   "with_time": 25,
+   "time_right": 24,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 3,
+   "labels_right": 3,
+   "pictures": 4,
+   "pictures_found": 4,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 2,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Monday"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "這個版本的速度快了很多，真的不錯。",
+     "time": "09:05"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:06"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:06"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run? We should test it on a real phone first. Can you send me the slides before the meeting?",
+     "time": "09:06"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:07"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Très bien, merci beaucoup pour ton aide !",
+     "time": "09:07"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:07"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The battery lasted the whole trip, which surprised me. The battery lasted the whole trip, which surprised me.",
+     "time": "09:08"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:09"
+    },
+    {
+     "type": "label",
+     "text": "Monday"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:09"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Ça marche, à demain alors.",
+     "time": "09:13"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "09:15"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:15"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:17"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven. Let's meet at the station around seven.",
+     "time": "09:21"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Ça marche, à demain alors.",
+     "time": "09:22"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "這個版本的速度快了很多，真的不錯。",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The new model is about twice as fast on the small board.",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "這個版本的速度快了很多，真的不錯。我們明天早上九點在車站見面。晚上要不要一起吃飯？",
+     "time": "09:25"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Can you send me the slides before the meeting? That sounds good to me.",
+     "time": "09:26"
+    },
+    {
+     "type": "label",
+     "text": "星期三"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The new model is about twice as fast on the small board. The new model is about twice as fast on the small board. The new model is about twice as fast on the small board.",
+     "time": "09:29"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:32"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run? I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:32"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。",
+      "time": "09:05"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:06"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:06"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run? We should test it on a real phone first. Can you send me the slides before the meeting?",
+      "time": "09:06"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:07"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Très bien, merci beaucoup pour ton aide !",
+      "time": "09:07"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:07"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The battery lasted the whole trip, which surprised me. The battery lasted the whole trip, which surprised me.",
+      "time": "09:08"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:09"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:09"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:13"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:15"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:13"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:15"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:15"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:17"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven. Let's meet at the station around seven.",
+      "time": "09:21"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:22"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The new model is about twice as fast on the small board.",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "這個版本的速度快了很多，真的不錯。我們明天早上九點在車站見面。晚上要不要一起吃飯？",
+      "time": "09:25"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Can you send me the slides before the meeting? That sounds good to me.",
+      "time": "09:26"
+     },
+     {
+      "type": "label",
+      "text": "星期三"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "09:26"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The new model is about twice as fast on the small board. The new model is about twice as fast on the small board. The new model is about twice as fast on the small board.",
+      "time": "09:29"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:32"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run? I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:32"
+     }
+    ]
+   ]
+  },
+  "chat-flings": {
+   "screens": 5,
+   "seconds": 189.0,
+   "messages": 23,
+   "predicted_messages": 23,
+   "text_exact": 17,
+   "side_right": 17,
+   "with_time": 23,
+   "time_right": 15,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 2,
+   "labels_right": 2,
+   "pictures": 3,
+   "pictures_found": 3,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 3,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Aujourd'hui"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我們明天早上九點在車站見面。你昨天看到那個結果了嗎？",
+     "time": "09:03"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。新竹今天的天氣很好，風也不大。",
+     "time": "09:04"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "你昨天看到那個結果了嗎？我們明天早上九點在車站見面。",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "We should test it on a real phone first.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:08"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Très bien, merci beaucoup pour ton aide ! Ça marche, à demain alors.",
+     "time": "09:09"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures. Je t'envoie les photos dès que possible. Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:11"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à la huit heures je Cappelles en arrivant, en te retrouver devant la gare a sept heures, First lien, merci beaudeup pour ton aide"
+    },
+    {
+     "type": "picture",
+     "side": "me"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "I will bring the cables and the spare charger: Did you see the results from yesterday's run? The battery took the whole trip; which surprised me.",
+     "time": "00:10"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "00:30"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Très bien, merci beaucoup pour ton aide ! L'atque data prist, it reste juste a vérifier les réglages, C'est rude tu as reçu mon message d'hier soir ?",
+     "time": "00:30"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. Ça marche, à demain alers.",
+     "time": "00:49"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我等=下再傳照片給你：",
+     "time": "00:44"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "00:48"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "00:47"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run? Did you see the results from yesterday's run? Can you send me the slides before the meeting?",
+     "time": "00:48"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Can you send me the slides before the meeting?",
+     "time": "09:31"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven. That sounds good to me. No rush, tomorrow morning is fine.",
+     "time": "09:31"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我們明天早上九點在車站見面。",
+     "time": "09:32"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Can you send me the slides before the meeting?",
+     "time": "09:33"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "No rush, tomorrow morning is fine.",
+     "time": "09:35"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "09:36"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我等一下再傳照片給你。新竹今天的天氣很好，風也不大。",
+     "time": "09:38"
+    },
+    {
+     "type": "label",
+     "text": "Monday"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "新竹今天的天氣很好，風也不大。謝謝你的幫忙，真的很感謝！你昨天看到那個結果了嗎？",
+     "time": "09:38"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I will bring the cables and the spare charger.",
+     "time": "09:40"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Aujourd'hui"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我們明天早上九點在車站見面。你昨天看到那個結果了嗎？",
+      "time": "09:03"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。新竹今天的天氣很好，風也不大。",
+      "time": "09:04"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？我們明天早上九點在車站見面。",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "We should test it on a real phone first.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:08"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Très bien, merci beaucoup pour ton aide ! Ça marche, à demain alors.",
+      "time": "09:09"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures. Je t'envoie les photos dès que possible. Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:11"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à la huit heures je Cappelles en arrivant, en te retrouver devant la gare a sept heures, First lien, merci beaudeup pour ton aide"
+     },
+     {
+      "type": "picture",
+      "side": "me"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "I will bring the cables and the spare charger: Did you see the results from yesterday's run? The battery took the whole trip; which surprised me.",
+      "time": "00:10"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "00:30"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Très bien, merci beaucoup pour ton aide ! L'atque data prist, it reste juste a vérifier les réglages, C'est rude tu as reçu mon message d'hier soir ?",
+      "time": "00:30"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. Ça marche, à demain alers.",
+      "time": "00:49"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我等=下再傳照片給你：",
+      "time": "00:44"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "00:48"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "00:47"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run? Did you see the results from yesterday's run? Can you send me the slides before the meeting?",
+      "time": "00:48"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting?",
+      "time": "09:31"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven. That sounds good to me. No rush, tomorrow morning is fine.",
+      "time": "09:31"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:32"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting?",
+      "time": "09:33"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:35"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:36"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我等一下再傳照片給你。新竹今天的天氣很好，風也不大。",
+      "time": "09:38"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:32"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting?",
+      "time": "09:33"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:35"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:36"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我等一下再傳照片給你。新竹今天的天氣很好，風也不大。",
+      "time": "09:38"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "新竹今天的天氣很好，風也不大。謝謝你的幫忙，真的很感謝！你昨天看到那個結果了嗎？",
+      "time": "09:38"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I will bring the cables and the spare charger.",
+      "time": "09:40"
+     }
+    ]
+   ]
+  },
+  "chat-overlay": {
+   "screens": 5,
+   "seconds": 180.2,
+   "messages": 25,
+   "predicted_messages": 25,
+   "text_exact": 22,
+   "side_right": 22,
+   "with_time": 25,
+   "time_right": 22,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 2,
+   "labels_right": 2,
+   "pictures": 4,
+   "pictures_found": 3,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 3,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Mardi"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "We should test it on a real phone first.",
+     "time": "09:07"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "謝謝你的幫忙，真的很感謝！",
+     "time": "09:10"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "新竹今天的天氣很好，風也不大。",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures.",
+     "time": "09:15"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？",
+     "time": "09:15"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？晚上要不要一起吃飯？謝謝你的幫忙，真的很感謝！",
+     "time": "09:16"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "We should test it on a real phone first. I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Can you send me the slides before the meeting?",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:20"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:23"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Ça marche, à demain alors.",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:26"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Je t'envoie les photos dès que possible. On se trouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. Très bien, merci beaucoup pour ton aide ! Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:29"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "09:32"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Ça marche, à demain alors.",
+     "time": "09:35"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "你昨天看到那個結果了嗎？這個版本的速度快了很多，真的不錯。",
+     "time": "09:37"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ? On se trouve devant la gare à sept heures. C'est de prêt, il reste juste à vérifier les réglages.",
+     "time": "09:39"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:42"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The new model is about twice as fast on the small board.",
+     "time": "09:43"
+    },
+    {
+     "type": "label",
+     "text": "Monday"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "這個版本的速度快了很多，真的不錯。我們明天早上九點在車站見面。這個版本的速度快了很多，真的不錯。",
+     "time": "09:43"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:46"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Très bien, merci beaucoup pour ton aide !",
+     "time": "09:49"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:49"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:52"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Can you send me the slides before the meeting?",
+     "time": "09:53"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:54"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Mardi"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "We should test it on a real phone first.",
+      "time": "09:07"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "謝謝你的幫忙，真的很感謝！",
+      "time": "09:10"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "新竹今天的天氣很好，風也不大。",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures.",
+      "time": "09:15"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "09:15"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？晚上要不要一起吃飯？謝謝你的幫忙，真的很感謝！",
+      "time": "09:16"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "We should test it on a real phone first. I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting?",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:20"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:23"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:26"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible. On se trouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. Très bien, merci beaucoup pour ton aide ! Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:29"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:32"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:35"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？這個版本的速度快了很多，真的不錯。",
+      "time": "09:37"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ? On se trouve devant la gare à sept heures. C'est de prêt, il reste juste à vérifier les réglages.",
+      "time": "09:39"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:42"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The new model is about twice as fast on the small board.",
+      "time": "09:43"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。我們明天早上九點在車站見面。這個版本的速度快了很多，真的不錯。",
+      "time": "09:43"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:46"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。我們明天早上九點在車站見面。這個版本的速度快了很多，真的不錯。",
+      "time": "09:43"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:46"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Très bien, merci beaucoup pour ton aide !",
+      "time": "09:49"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:49"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:52"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting?",
+      "time": "09:53"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:54"
+     }
+    ]
+   ]
+  },
+  "chat-shade": {
+   "screens": 5,
+   "seconds": 193.2,
+   "messages": 24,
+   "predicted_messages": 24,
+   "text_exact": 22,
+   "side_right": 22,
+   "with_time": 24,
+   "time_right": 22,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 3,
+   "labels_right": 3,
+   "pictures": 3,
+   "pictures_found": 4,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 2,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Monday"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "We should test it on a real phone first.",
+     "time": "09:04"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "這個版本的速度快了很多，真的不錯。會議改到下午三點，記得帶筆電。晚上要不要一起吃飯？",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "No rush, tomorrow morning is fine.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:08"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:09"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "這個版本的速度快了很多，真的不錯。",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I will bring the cables and the spare charger. The battery lasted the whole trip, which surprised me.",
+     "time": "09:13"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "謝謝你的幫忙，真的很感謝！",
+     "time": "09:16"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我等一下再傳照片給你。我們明天早上九點在車站見面。",
+     "time": "09:18"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:19"
+    },
+    {
+     "type": "label",
+     "text": "星期三"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "謝謝你的幫忙，真的很感謝！",
+     "time": "09:22"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:22"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures. C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "09:25"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Did you see the results from yesterday's run? I pushed the fix, can you check the logs when you have a minute? I will bring the cables and the spare charger.",
+     "time": "09:27"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:28"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "No rush, tomorrow morning is fine. We should test it on a real phone first. We should test it on a real phone first.",
+     "time": "09:30"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "That sounds good to me. I will bring the cables and the spare charger.",
+     "time": "09:33"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "No rush, tomorrow morning is fine.",
+     "time": "09:36"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages. On se trouve devant la gare à sept heures.",
+     "time": "09:37"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Ça marche, à demain alors.",
+     "time": "09:39"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Est-ce que tu as reçu mon message d'hier soir ? C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:41"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "09:44"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "No rush, tomorrow morning is fine.",
+     "time": "09:47"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Je t'envoie les photos dès que possible.",
+     "time": "09:47"
+    },
+    {
+     "type": "label",
+     "text": "今天"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "晚上要不要一起吃飯？這個版本的速度快了很多，真的不錯。",
+     "time": "09:48"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Can you send me the slides before the meeting? We should test it on a real phone first. I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:51"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:52"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Monday"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "We should test it on a real phone first.",
+      "time": "09:04"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。會議改到下午三點，記得帶筆電。晚上要不要一起吃飯？",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:08"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:09"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "這個版本的速度快了很多，真的不錯。",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I will bring the cables and the spare charger. The battery lasted the whole trip, which surprised me.",
+      "time": "09:13"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "謝謝你的幫忙，真的很感謝！",
+      "time": "09:16"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我等一下再傳照片給你。我們明天早上九點在車站見面。",
+      "time": "09:18"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:19"
+     },
+     {
+      "type": "label",
+      "text": "星期三"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "謝謝你的幫忙，真的很感謝！",
+      "time": "09:22"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:22"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures. C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:25"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:25"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Did you see the results from yesterday's run? I pushed the fix, can you check the logs when you have a minute? I will bring the cables and the spare charger.",
+      "time": "09:27"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:28"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine. We should test it on a real phone first. We should test it on a real phone first.",
+      "time": "09:30"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "That sounds good to me. I will bring the cables and the spare charger.",
+      "time": "09:33"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:36"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages. On se trouve devant la gare à sept heures.",
+      "time": "09:37"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Ça marche, à demain alors.",
+      "time": "09:39"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages. Est-ce que tu as reçu mon message d'hier soir ? C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:41"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:44"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:47"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:47"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "晚上要不要一起吃飯？這個版本的速度快了很多，真的不錯。",
+      "time": "09:48"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:44"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:47"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Je t'envoie les photos dès que possible.",
+      "time": "09:47"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "晚上要不要一起吃飯？這個版本的速度快了很多，真的不錯。",
+      "time": "09:48"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Can you send me the slides before the meeting? We should test it on a real phone first. I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:51"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:52"
+     }
+    ]
+   ]
+  },
+  "chat-slow": {
+   "screens": 7,
+   "seconds": 229.7,
+   "messages": 30,
+   "predicted_messages": 30,
+   "text_exact": 29,
+   "side_right": 29,
+   "with_time": 30,
+   "time_right": 29,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 4,
+   "labels_right": 4,
+   "pictures": 8,
+   "pictures_found": 8,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 4,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Aujourd'hui"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. Ça marche, à demain alors.",
+     "time": "09:02"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ? Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:02"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:02"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:06"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "這個版本的速度快了很多，真的不錯。",
+     "time": "09:09"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:11"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "我等一下再傳照片給你。",
+     "time": "09:14"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？會議改到下午三點，記得帶筆電。",
+     "time": "09:17"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我們明天早上九點在車站見面。",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:21"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I pushed the fix, can you check the logs when you have a minute? Did you see the results from yesterday's run? I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "這個版本的速度快了很多，真的不錯。謝謝你的幫忙，真的很感謝！新竹今天的天氣很好，風也不大。",
+     "time": "09:26"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Je t'envoie les photos dès que possible. Ça marche, à demain alors.",
+     "time": "09:27"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven.",
+     "time": "09:29"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:31"
+    },
+    {
+     "type": "label",
+     "text": "Yesterday"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven. Can you send me the slides before the meeting? That sounds good to me.",
+     "time": "09:33"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:34"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:34"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:36"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:39"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "謝謝你的幫忙，真的很感謝！會議改到下午三點，記得帶筆電。",
+     "time": "09:40"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ? Très bien, merci beaucoup pour ton aide !",
+     "time": "09:43"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "That sounds good to me.",
+     "time": "09:43"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:45"
+    },
+    {
+     "type": "label",
+     "text": "Aujourd'hui"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？新竹今天的天氣很好，風也不大。謝謝你的幫忙，真的很感謝！",
+     "time": "09:48"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Ça marche, à demain alors.",
+     "time": "09:51"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:53"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The new model is about twice as fast on the small board.",
+     "time": "09:54"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "會議改到下午三點，記得帶筆電。謝謝你的幫忙，真的很感謝！我們明天早上九點在車站見面。",
+     "time": "09:56"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我等一下再傳照片給你。",
+     "time": "09:57"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Très bien, merci beaucoup pour ton aide !",
+     "time": "09:59"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "10:02"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "10:05"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "10:08"
+    },
+    {
+     "type": "label",
+     "text": "今天"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "That sounds good to me. The new model is about twice as fast on the small board.",
+     "time": "10:10"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The battery lasted the whole trip, which surprised me.",
+     "time": "10:10"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Aujourd'hui"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. Ça marche, à demain alors.",
+      "time": "09:02"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ? Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:02"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:02"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:06"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。",
+      "time": "09:09"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:11"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "我等一下再傳照片給你。",
+      "time": "09:14"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？會議改到下午三點，記得帶筆電。",
+      "time": "09:17"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:21"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I pushed the fix, can you check the logs when you have a minute? Did you see the results from yesterday's run? I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "這個版本的速度快了很多，真的不錯。謝謝你的幫忙，真的很感謝！新竹今天的天氣很好，風也不大。",
+      "time": "09:26"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Je t'envoie les photos dès que possible. Ça marche, à demain alors.",
+      "time": "09:27"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven.",
+      "time": "09:29"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:31"
+     },
+     {
+      "type": "label",
+      "text": "Yesterday"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven. Can you send me the slides before the meeting? That sounds good to me.",
+      "time": "09:33"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:34"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:34"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:36"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:39"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "謝謝你的幫忙，真的很感謝！會議改到下午三點，記得帶筆電。",
+      "time": "09:40"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ? Très bien, merci beaucoup pour ton aide !",
+      "time": "09:43"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "That sounds good to me.",
+      "time": "09:43"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "That sounds good to me.",
+      "time": "09:43"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:45"
+     },
+     {
+      "type": "label",
+      "text": "Aujourd'hui"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？新竹今天的天氣很好，風也不大。謝謝你的幫忙，真的很感謝！",
+      "time": "09:48"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:51"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:53"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The new model is about twice as fast on the small board.",
+      "time": "09:54"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "會議改到下午三點，記得帶筆電。謝謝你的幫忙，真的很感謝！我們明天早上九點在車站見面。",
+      "time": "09:56"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我等一下再傳照片給你。",
+      "time": "09:57"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Très bien, merci beaucoup pour ton aide !",
+      "time": "09:59"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "10:02"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "10:05"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "10:05"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "10:08"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "That sounds good to me. The new model is about twice as fast on the small board.",
+      "time": "10:10"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The battery lasted the whole trip, which surprised me.",
+      "time": "10:10"
+     }
+    ]
+   ]
+  },
+  "chat-upward": {
+   "screens": 6,
+   "seconds": 218.5,
+   "messages": 32,
+   "predicted_messages": 28,
+   "text_exact": 24,
+   "side_right": 24,
+   "with_time": 32,
+   "time_right": 24,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 3,
+   "labels_right": 3,
+   "pictures": 5,
+   "pictures_found": 5,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 1,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Aujourd'hui"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:21"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:23"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Très bien, merci beaucoup pour ton aide ! On se trouve devant la gare à sept heures.",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "I will bring the cables and the spare charger.",
+     "time": "09:26"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:10"
+    },
+    {
+     "type": "picture",
+     "side": "them",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "新竹今天的天氣很好，風也不大。",
+     "time": "09:13"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:15"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The new model is about twice as fast on the small board.",
+     "time": "09:18"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:28"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "謝謝你的幫忙，真的很感謝！晚上要不要一起吃飯？",
+     "time": "09:29"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:31"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:14"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "That sounds good to me.",
+     "time": "09:35"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:38"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "09:41"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？新竹今天的天氣很好，風也不大。",
+     "time": "09:42"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Très bien, merci beaucoup pour ton aide !",
+     "time": "09:44"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:45"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:48"
+    },
+    {
+     "type": "label",
+     "text": "今天"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "謝謝你的幫忙，真的很感謝！",
+     "time": "09:51"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+     "time": "09:54"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "On se trouve devant la gare à sept heures. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:58"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:58"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我們明天早上九點在車站見面。謝謝你的幫忙，真的很感謝！",
+     "time": "10:01"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？",
+     "time": "10:04"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "10:05"
+    },
+    {
+     "type": "label",
+     "text": "今天"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。我們明天早上九點在車站見面。謝謝你的幫忙，真的很感謝！",
+     "time": "10:05"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "10:06"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "會議改到下午三點，記得帶筆電。",
+     "time": "10:09"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "晚上要不要一起吃飯？",
+     "time": "10:10"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我等一下再傳照片給你。",
+     "time": "10:11"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The battery lasted the whole trip, which surprised me.",
+     "time": "10:13"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:10"
+     },
+     {
+      "type": "picture",
+      "side": "them",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "新竹今天的天氣很好，風也不大。",
+      "time": "09:13"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:15"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The new model is about twice as fast on the small board.",
+      "time": "09:18"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Aujourd'hui"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:21"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:23"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Très bien, merci beaucoup pour ton aide ! On se trouve devant la gare à sept heures.",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "I will bring the cables and the spare charger.",
+      "time": "09:26"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:27"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:28"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "謝謝你的幫忙，真的很感謝！晚上要不要一起吃飯？",
+      "time": "09:29"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:31"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:14"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "That sounds good to me.",
+      "time": "09:35"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:38"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:41"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "09:41"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？新竹今天的天氣很好，風也不大。",
+      "time": "09:42"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant. Très bien, merci beaucoup pour ton aide !",
+      "time": "09:44"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:45"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:48"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "謝謝你的幫忙，真的很感謝！",
+      "time": "09:51"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:54"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Le train arrive à dix-huit heures, je t'appelle en arrivant.",
+      "time": "09:57"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "On se trouve devant la gare à sept heures. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:58"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:58"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。謝謝你的幫忙，真的很感謝！",
+      "time": "10:01"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "10:04"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "10:05"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。謝謝你的幫忙，真的很感謝！",
+      "time": "10:01"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "10:04"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "10:05"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。我們明天早上九點在車站見面。謝謝你的幫忙，真的很感謝！",
+      "time": "10:05"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "10:06"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "會議改到下午三點，記得帶筆電。",
+      "time": "10:09"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "晚上要不要一起吃飯？",
+      "time": "10:10"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我等一下再傳照片給你。",
+      "time": "10:11"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The battery lasted the whole trip, which surprised me.",
+      "time": "10:13"
+     }
+    ]
+   ]
+  },
+  "chat-vfr": {
+   "screens": 5,
+   "seconds": 201.5,
+   "messages": 33,
+   "predicted_messages": 32,
+   "text_exact": 28,
+   "side_right": 28,
+   "with_time": 33,
+   "time_right": 28,
+   "with_name": 0,
+   "name_right": 0,
+   "labels": 3,
+   "labels_right": 3,
+   "pictures": 1,
+   "pictures_found": 1,
+   "screen_exact": 0,
+   "valid": 1,
+   "gaps": 2,
+   "joined": [
+    {
+     "type": "label",
+     "text": "Mardi"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "We should test it on a real phone first. That sounds good to me.",
+     "time": "09:05"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run?",
+     "time": "09:08"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:10"
+    },
+    {
+     "type": "picture",
+     "side": "me",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:12"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "No rush, tomorrow morning is fine.",
+     "time": "09:14"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The battery lasted the whole trip, which surprised me.",
+     "time": "09:16"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我們明天早上九點在車站見面。",
+     "time": "09:18"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "The new model is about twice as fast on the small board.",
+     "time": "09:20"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !",
+     "time": "09:22"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Let's meet at the station around seven.",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Can you send me the slides before the meeting?",
+     "time": "09:24"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Très bien, merci beaucoup pour ton aide !",
+     "time": "09:25"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Ça marche, à demain alors.",
+     "time": "09:28"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Did you see the results from yesterday's run? Did you see the results from yesterday's run?",
+     "time": "09:29"
+    },
+    {
+     "type": "label",
+     "text": "今天"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:29"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Ça marche, à demain alors. Je t'envoie les photos dès que possible.",
+     "time": "09:32"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Est-ce que tu as reçu mon message d'hier soir ? On se trouve devant la gare à sept heures. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:33"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "The new model is about twice as fast on the small board.",
+     "time": "09:35"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:35"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I will bring the cables and the spare charger.",
+     "time": "09:36"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Ça marche, à demain alors. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:36"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "I pushed the fix, can you check the logs when you have a minute?",
+     "time": "09:38"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "我們明天早上九點在車站見面。",
+     "time": "09:41"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "On se trouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !",
+     "time": "09:43"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？",
+     "time": "09:45"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "Can you send me the slides before the meeting? The battery lasted the whole trip, which surprised me. Let's meet at the station around seven.",
+     "time": "09:48"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "你昨天看到那個結果了嗎？",
+     "time": "09:48"
+    },
+    {
+     "type": "gap"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "新竹今天的天氣很好，風也不大。",
+     "time": "09:51"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "On se trouve devant la gare à sept heures. Je t'envoie les photos dès que possible. Est-ce que tu as reçu mon message d'hier soir ?",
+     "time": "09:51"
+    },
+    {
+     "type": "message",
+     "side": "me",
+     "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+     "time": "09:53"
+    },
+    {
+     "type": "label",
+     "text": "今天"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "晚上要不要一起吃飯？我們明天早上九點在車站見面。新竹今天的天氣很好，風也不大。",
+     "time": "09:53"
+    },
+    {
+     "type": "message",
+     "side": "them",
+     "text": "Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.",
+     "time": "09:53"
+    }
+   ],
+   "screens_read": [
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "Mardi"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "We should test it on a real phone first. That sounds good to me.",
+      "time": "09:05"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run?",
+      "time": "09:08"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:10"
+     },
+     {
+      "type": "picture",
+      "side": "me",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:12"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "No rush, tomorrow morning is fine.",
+      "time": "09:14"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The battery lasted the whole trip, which surprised me.",
+      "time": "09:16"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:18"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:18"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "The new model is about twice as fast on the small board.",
+      "time": "09:20"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !",
+      "time": "09:22"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Let's meet at the station around seven.",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Can you send me the slides before the meeting?",
+      "time": "09:24"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Très bien, merci beaucoup pour ton aide !",
+      "time": "09:25"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Ça marche, à demain alors.",
+      "time": "09:28"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Did you see the results from yesterday's run? Did you see the results from yesterday's run?",
+      "time": "09:29"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:29"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Ça marche, à demain alors. Je t'envoie les photos dès que possible.",
+      "time": "09:32"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Est-ce que tu as reçu mon message d'hier soir ? On se trouve devant la gare à sept heures. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:33"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "The new model is about twice as fast on the small board.",
+      "time": "09:35"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:35"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I will bring the cables and the spare charger.",
+      "time": "09:36"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Ça marche, à demain alors. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:36"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "I pushed the fix, can you check the logs when you have a minute?",
+      "time": "09:38"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "我們明天早上九點在車站見面。",
+      "time": "09:41"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "On se trouve devant la gare à sept heures. Très bien, merci beaucoup pour ton aide !",
+      "time": "09:43"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？",
+      "time": "09:45"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "Can you send me the slides before the meeting? The battery lasted the whole trip, which surprised me. Let's meet at the station around seven.",
+      "time": "09:48"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "你昨天看到那個結果了嗎？",
+      "time": "09:48"
+     }
+    ],
+    [
+     {
+      "type": "chat",
+      "title": "Camille 小陳"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "新竹今天的天氣很好，風也不大。",
+      "time": "09:51"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "On se trouve devant la gare à sept heures. Je t'envoie les photos dès que possible. Est-ce que tu as reçu mon message d'hier soir ?",
+      "time": "09:51"
+     },
+     {
+      "type": "message",
+      "side": "me",
+      "text": "C'est déjà prêt, il reste juste à vérifier les réglages.",
+      "time": "09:53"
+     },
+     {
+      "type": "label",
+      "text": "今天"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "晚上要不要一起吃飯？我們明天早上九點在車站見面。新竹今天的天氣很好，風也不大。",
+      "time": "09:53"
+     },
+     {
+      "type": "message",
+      "side": "them",
+      "text": "Il faudra prévoir un peu plus de temps pour les essais. Il faudra prévoir un peu plus de temps pour les essais.",
+      "time": "09:53"
+     }
+    ]
+   ]
+  }
+ },
+ "total": {
+  "messages": 252,
+  "predicted_messages": 246,
+  "text_exact": 222,
+  "side_right": 222,
+  "with_time": 252,
+  "time_right": 220,
+  "with_name": 0,
+  "name_right": 0,
+  "labels": 26,
+  "labels_right": 26,
+  "pictures": 38,
+  "pictures_found": 38,
+  "screen_exact": 0,
+  "valid": 9,
+  "%": {
+   "text_exact": 88.1,
+   "side_right": 88.1,
+   "time_right": 87.3,
+   "name_right": null,
+   "invented": 9.8,
+   "screen_exact": 0.0,
+   "valid": 100.0
+  },
+  "examples": 9
+ }
+}

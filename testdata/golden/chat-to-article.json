@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "region_height_px": 918,
+   "visited_px": 2218,
+   "pages": 3
+  },
+  {
+   "region_height_px": 918,
+   "visited_px": 2418,
+   "pages": 3
+  },
+  {
+   "region_height_px": 916,
+   "visited_px": 2016,
+   "pages": 3
+  }
+ ],
+ "pages": [
+  {
+   "segment": 1,
+   "index": 1,
+   "position_px": 0,
+   "overlap_px": null,
+   "settled": true
+  },
+  {
+   "segment": 1,
+   "index": 2,
+   "position_px": 806,
+   "overlap_px": 112,
+   "settled": false
+  },
+  {
+   "segment": 1,
+   "index": 3,
+   "position_px": 1300,
+   "overlap_px": 424,
+   "settled": true
+  },
+  {
+   "segment": 2,
+   "index": 1,
+   "position_px": 0,
+   "overlap_px": null,
+   "settled": true
+  },
+  {
+   "segment": 2,
+   "index": 2,
+   "position_px": 811,
+   "overlap_px": 107,
+   "settled": false
+  },
+  {
+   "segment": 2,
+   "index": 3,
+   "position_px": 1500,
+   "overlap_px": 229,
+   "settled": true
+  },
+  {
+   "segment": 3,
+   "index": 1,
+   "position_px": 0,
+   "overlap_px": null,
+   "settled": true
+  },
+  {
+   "segment": 3,
+   "index": 2,
+   "position_px": 796,
+   "overlap_px": 120,
+   "settled": false
+  },
+  {
+   "segment": 3,
+   "index": 3,
+   "position_px": 1100,
+   "overlap_px": 612,
+   "settled": true
+  }
+ ],
+ "gaps": 0,
+ "overlays": 0
+}

@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+deploy/secrets.env
+runs/
+store/
+private/
+testdata/
+**/__pycache__
+**/*.mp4
+!front/demo-files/*.mp4

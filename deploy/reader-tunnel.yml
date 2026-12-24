@@ -1,0 +1,15 @@
+# File: deploy/reader-tunnel.yml
+# Description: Added to compose.yml on the machine that has the model: Cloudflare's connector beside the reader,
+# so the front on the server reaches it through the reader's tunnel (READER_HOST), behind Cloudflare Access:
+# only the front's service token passes. Started and stopped by scripts/serve.sh (--public, --stop).
+services:
+  reader-tunnel:
+    image: cloudflare/cloudflared:2026.12.2
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${READER_TUNNEL_TOKEN:?the reader tunnel's token, from deploy/secrets.env}
+    networks: [default, readers]  # out to Cloudflare, and in to the reader; its routes are fixed by the tunnel
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"

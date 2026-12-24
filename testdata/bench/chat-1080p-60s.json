@@ -1,0 +1,23 @@
+{
+  "name": "chat-1080p-60s",
+  "description": "A speed bench, not a test: about a minute of a chat at a phone's full resolution (1080 x 2340), screens scrolled with pauses between them.",
+  "seed": 21,
+  "fps": 30,
+  "viewport": {"width": 1080, "height": 2340},
+  "bars": {"status": 72, "header": 184, "input": 168, "nav": 88},
+  "trajectory": [
+    {"pause": 1.0},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5},
+    {"scroll": 1500, "speed": 500}, {"pause": 1.5}
+  ]
+}

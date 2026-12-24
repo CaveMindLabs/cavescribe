@@ -1,0 +1,48 @@
+{
+ "segments": [
+  {
+   "region_height_px": 918,
+   "visited_px": 3918,
+   "pages": 5
+  }
+ ],
+ "pages": [
+  {
+   "segment": 1,
+   "index": 1,
+   "position_px": 0,
+   "overlap_px": null,
+   "settled": true
+  },
+  {
+   "segment": 1,
+   "index": 2,
+   "position_px": 761,
+   "overlap_px": 158,
+   "settled": false
+  },
+  {
+   "segment": 1,
+   "index": 3,
+   "position_px": 1500,
+   "overlap_px": 179,
+   "settled": true
+  },
+  {
+   "segment": 1,
+   "index": 4,
+   "position_px": 2314,
+   "overlap_px": 104,
+   "settled": false
+  },
+  {
+   "segment": 1,
+   "index": 5,
+   "position_px": 3000,
+   "overlap_px": 232,
+   "settled": true
+  }
+ ],
+ "gaps": 0,
+ "overlays": 0
+}

@@ -1,0 +1,16 @@
+# File: recording/pyproject.toml
+# Description: The recording part's project file: the package, its command, and pytest's settings (the dependencies are pinned in requirements.in and locked in requirements.lock).
+
+[project]
+name = "cutter"
+version = "0.1.0"
+description = "Cut a screen recording into the normal-size screenshots you would have taken."
+requires-python = ">=3.14"
+
+[project.scripts]
+cutter = "cutter.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# No cache directory: nothing is written into the bind-mounted repository.
+addopts = "-p no:cacheprovider -ra"

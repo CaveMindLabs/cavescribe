@@ -1,0 +1,125 @@
+# File: compose.yml
+# Description: Cavescribe's containers: "recording", the cutter and the synthetic recordings, through
+# scripts/recording/*.sh; "lab" (with the graphics card) and "lab-cpu" (without), the model's work, through
+# scripts/lab.sh; "front" and "reader", the service, through scripts/serve.sh.
+
+name: cavescribe
+
+services:
+  # No network at all: personal recordings are read here, and nothing may leave the machine. The
+  # repository is at /repo; the data folder (outside the repository) gives /data/recordings
+  # (read-only) and /data/runs.
+  recording:
+    build:
+      context: ./recording
+    image: cavescribe-recording:dev
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    network_mode: none
+    working_dir: /repo/recording
+    volumes:
+      - .:/repo
+      - ${DATA_DIR:?run through scripts/recording/*.sh, or set DATA_DIR}/recordings:/data/recordings:ro
+      - ${DATA_DIR:?run through scripts/recording/*.sh, or set DATA_DIR}/runs:/data/runs
+
+  # The model's work. The heavy files (models, examples, trained weights) live in /store: the Docker
+  # volume "store", or a folder named by STORE_FOLDER in .env; never in git.
+  lab: &lab
+    build:
+      context: ./lab
+    image: cavescribe-lab:local
+    working_dir: /work
+    volumes:
+      - .:/work
+      - ${STORE_FOLDER:-store}:/store
+      - ${DATA_DIR:?run through scripts/lab.sh, or set DATA_DIR}/runs:/data/runs:ro
+    environment:
+      HF_HOME: /store/huggingface
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      USE_HUB_KERNELS: "NO"        # transformers would fetch extra code by itself, at no fixed version
+      HF_TOKEN: ${HF_TOKEN:-}
+      CLOUDFLARE_API_TOKEN: ${CLOUDFLARE_API_TOKEN:-}  # deploy/cloudflare.py only
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  # The same, without the graphics card: downloads, publishing, the unit tests.
+  lab-cpu:
+    <<: *lab
+    deploy: {}
+
+  # The front (no model: the page, the uploads, the cutting, the joining) on port 8360 of this machine
+  # only; CAVESCRIBE_BIND=0.0.0.0 to open it to a phone on the same network. It asks the reader beside
+  # it, or another one named by READER_URL and READER_KEY.
+  front:
+    build:
+      context: .
+      dockerfile: front/Dockerfile
+    image: cavescribe-front:local
+    ports:
+      - "${CAVESCRIBE_BIND:-127.0.0.1}:${CAVESCRIBE_PORT:-8360}:8360"
+    environment:
+      READER_URL: ${READER_URL:-http://reader:8361}
+      READER_KEY: ${READER_KEY:-}
+      CONTACT: ${CONTACT:-}
+      DEMO_URL: ${DEMO_URL:-}
+    networks: [default, readers]
+
+  # The reader (the model) on the processor; "reader-gpu" on the graphics card. No port on this machine:
+  # only the front reaches it (or the reader's tunnel, deploy/), on "readers", a network with no way out
+  # (no internet, no home network).
+  # It sees only its code and the model, both read-only; it runs as an ordinary user, without Linux
+  # privileges, on a read-only system.
+  reader: &reader
+    image: cavescribe-lab:local
+    working_dir: /work
+    command: ["uvicorn", "cavescribe.reader:app", "--host", "0.0.0.0", "--port", "8361"]
+    user: "1000:1000"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 10g
+    networks:
+      readers:
+        aliases: [reader]       # the front and the tunnel find either reader under this name
+    volumes:
+      - ./src:/work/src:ro
+      - ./settings.toml:/work/settings.toml:ro
+      - ${STORE_FOLDER:-store}:/store:ro
+    environment: &reader-env
+      HOME: /tmp
+      PYTHONDONTWRITEBYTECODE: "1"
+      HF_HOME: /store/huggingface
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_OFFLINE: "1"          # the models are already in /store: nothing is fetched while reading
+      TOKENIZERS_PARALLELISM: "false"
+      USE_HUB_KERNELS: "NO"
+      PYTHONPATH: /work/src
+      CAVESCRIBE_DEVICE: cpu
+      CAVESCRIBE_RUN: ${CAVESCRIBE_RUN:-runs/published}
+      READER_KEY: ${READER_KEY:-}
+
+  reader-gpu:
+    <<: *reader
+    environment:
+      <<: *reader-env
+      CAVESCRIBE_DEVICE: cuda
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+networks:
+  readers:
+    internal: true                # no way out: the reader can answer, never call anywhere
+
+volumes:
+  store:

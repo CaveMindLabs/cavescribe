@@ -1,0 +1,12 @@
+{
+  "name": "chat-shade",
+  "description": "The notification shade pulled down over a paused chat, held a second, pushed back up, then the chat scrolled on: no page of the shade, the chat paged once.",
+  "seed": 12,
+  "fps": 30,
+  "shade": {"at": 4.1, "down": 0.3, "hold": 1.0, "up": 0.3},
+  "trajectory": [
+    {"pause": 0.6},
+    {"scroll": 1400, "speed": 450}, {"pause": 2.2},
+    {"scroll": 1400, "speed": 450}, {"pause": 0.6}
+  ]
+}

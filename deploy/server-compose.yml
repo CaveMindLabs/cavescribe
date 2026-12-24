@@ -1,0 +1,38 @@
+# File: deploy/server-compose.yml
+# Description: The front alone on a small server (no model, no port published): its image from a registry, and
+# its own Cloudflare tunnel to FRONT_HOST. Values in .env next to this file; both shipped by deploy/ship.sh.
+name: cavescribe
+x-logs: &logs
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+services:
+  front:
+    image: ${FRONT_IMAGE:?the image's name}:${CAVESCRIBE_VERSION:?the version tag}
+    restart: unless-stopped
+    environment:
+      READER_URL: ${READER_URL:?the reader's address through its tunnel}
+      READER_KEY: ${READER_KEY:?the key shared with the reader}
+      CF_ACCESS_CLIENT_ID: ${CF_ACCESS_CLIENT_ID:?the front's Access service token}
+      CF_ACCESS_CLIENT_SECRET: ${CF_ACCESS_CLIENT_SECRET:?the front's Access service token}
+      CONTACT: ${CONTACT:-}
+      DEMO_URL: ${DEMO_URL:-}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-50}
+    read_only: true
+    tmpfs:
+      - /tmp:size=768m        # the uploads and the screens cut from them, in memory, gone with the job
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1536m
+    logging: *logs
+  tunnel:
+    image: cloudflare/cloudflared:2026.12.2
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${FRONT_TUNNEL_TOKEN:?the front tunnel's token}
+    restart: unless-stopped
+    depends_on: [front]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    logging: *logs

@@ -1,0 +1,10 @@
+# The front: no model, no torch. The cutter's own pins (numpy, OpenCV, PyAV), Pillow for the
+# thumbnails, the web service, and httpx to reach the reader (PyPI, read 2026-12-21).
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+av==19.0.2
+pillow==13.0.0
+fastapi==0.168.3
+uvicorn==0.58.0
+python-multipart==0.0.37
+httpx==0.29.0
