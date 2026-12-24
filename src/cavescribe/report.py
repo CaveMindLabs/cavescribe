@@ -10,13 +10,13 @@ import re
 from .settings import RESULTS, ROOT
 
 # The base model at its best among the questions tried: the messages alone; the messages with their names, on the
-# screens that show names; the whole screen.
-MESSAGES, NAMES, WHOLE = (f"base-Qwen3.5-0.8B-test-{question}-prompt" for question in ("messages", "names", "full"))
+# screens that show names. A row without one is in the table by language only.
+MESSAGES, NAMES = (f"base-Qwen3.5-0.8B-test-{question}-prompt" for question in ("messages", "names"))
 AFTER = "ours-Qwen3.5-0.8B-test-second"
 LANGUAGES = {"en": "English", "fr": "French", "zh": "Traditional Chinese"}
 ROWS = [("chats", "text_exact", "Chat messages read exactly", MESSAGES), ("chats", "side_right", "Sender right (me or them)", MESSAGES),
         ("chats", "time_right", "Time right, where shown", MESSAGES), ("chats", "name_right", "Sender's name right, in groups", NAMES),
-        ("chats", "screen_exact", "Whole screens right, to the last character", WHOLE),
+        ("chats", "screen_exact", "Whole screens right, to the last character", None),
         ("letters", "fields_right", "Letter details read exactly", MESSAGES), ("letters", "amount", "Amounts right", MESSAGES),
         ("letters", "due", "Due dates right", MESSAGES), ("letters", "letter_exact", "Whole letters right, to the last character", MESSAGES)]
 
@@ -34,7 +34,7 @@ def compare() -> str:
     after = read(AFTER)
     share = lambda report, kind, key: f"{report[kind]['total']['%'][key]}%"  # noqa: E731
     return table(["", "Before: the base model", "After the training"],
-                 [[label, share(read(before), kind, key), f"**{share(after, kind, key)}**"] for kind, key, label, before in ROWS])
+                 [[label, share(read(before), kind, key), f"**{share(after, kind, key)}**"] for kind, key, label, before in ROWS if before])
 
 
 def languages() -> str:

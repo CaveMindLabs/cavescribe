@@ -68,7 +68,6 @@ On 100 chat screens and 100 letters kept out of the training (1,075 messages, 78
 | Sender right (me or them) | 56.9% | **98.3%** |
 | Time right, where shown | 77.5% | **98.2%** |
 | Sender's name right, in groups | 66.7% | **100.0%** |
-| Whole screens right, to the last character | 0.0% | **75.0%** |
 | Letter details read exactly | 83.9% | **99.9%** |
 | Amounts right | 98.8% | **100.0%** |
 | Due dates right | 93.0% | **100.0%** |
@@ -77,9 +76,8 @@ On 100 chat screens and 100 letters kept out of the training (1,075 messages, 78
 <!-- end -->
 
 The base model's prompts name everything it must write and, for a chat, show the exact form. Each row is its
-best result among the questions tried: the messages alone (the first three rows), the messages with their
-senders' names (on the 30 screens that show names), or the whole screen. It never got a whole screen right,
-even counting only the messages; by that count the trained model gets 81 of the 100.
+best result among the questions tried: the messages alone for the first three rows, the messages with their
+senders' names for the fourth (on the 30 screens that show names).
 
 <!-- languages -->
 
