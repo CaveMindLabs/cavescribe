@@ -1,5 +1,5 @@
-"""Publishes a trained reader to Hugging Face: the adapter, its page (cards/MODEL_CARD.md), the license and
-two generated examples.
+"""Publishes a trained reader to Hugging Face: the adapter, its page (cards/MODEL_CARD.md), the license,
+two generated examples and the demo video's picture.
 
     bash scripts/lab.sh --cpu python -m cavescribe.publish runs/<run>
     bash scripts/lab.sh --cpu python -m cavescribe.publish            # the page alone, the adapter untouched
@@ -19,7 +19,7 @@ from huggingface_hub import CommitOperationAdd, HfApi  # noqa: E402
 from .settings import ROOT, SETTINGS, STORE  # noqa: E402
 
 PAGE = {"README.md": "cards/MODEL_CARD.md", "LICENSE.md": "LICENSE.md", "examples/letter.jpg": "docs/examples/letter.jpg",
-        "examples/chat.png": "front/demo-files/screen.png"}
+        "examples/chat.png": "front/demo-files/screen.png", "examples/video.jpg": "docs/shots/video.jpg"}
 
 
 def main() -> None:

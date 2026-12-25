@@ -4,6 +4,10 @@ Reads a **photo of a letter**, a **chat screenshot** or a **screen recording of 
 structured text, in English, French and Traditional Chinese. A small vision model does it, fine-tuned for
 exactly this, and all of it runs on your own machine.
 
+**See it work**, in 89 seconds, on YouTube:
+
+<a href="https://youtu.be/oAxzmhSRtb4"><img src="docs/shots/video.jpg" width="560" alt="The demo video: a letter and a whole chat read on a laptop"></a>
+
 **A letter**, photographed at an angle with a shadow across it, and what the model writes:
 
 <img src="docs/examples/letter.jpg" width="330" alt="A photographed bill, at an angle, a shadow across it">
@@ -149,8 +153,8 @@ Each step is one command. The graphics card is needed only where the table says 
 
 | Step | Command | On the laptop |
 |---|---|---|
-| The tests | `bash scripts/lab.sh --cpu python -m unittest` and `bash scripts/recording/test.sh` | 2 minutes |
 | The sentences | `bash scripts/lab.sh --cpu python -m factory.text` | seconds |
+| The tests | `bash scripts/lab.sh --cpu python -m unittest` and `bash scripts/recording/test.sh` | 2 minutes |
 | A few examples to look at | `bash scripts/lab.sh --cpu python -m factory.build samples` | seconds |
 | Every example, 10,300 pictures | `bash scripts/lab.sh --cpu python -m factory.build all` | less than an hour |
 | The base model, before any training | `bash scripts/lab.sh python -m cavescribe.evaluate base --prompt messages` | 30 minutes, card |

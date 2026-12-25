@@ -30,6 +30,10 @@ program can use), in English, French and Traditional Chinese. These are the adde
 The code, with a web page that also reads a whole **screen recording** of a chat, runs on your own machine:
 [CaveMindLabs/cavescribe on GitHub](https://github.com/CaveMindLabs/cavescribe).
 
+**See it work**, in 89 seconds, on YouTube:
+
+<a href="https://youtu.be/oAxzmhSRtb4"><img src="https://huggingface.co/CaveMindLabs/cavescribe/resolve/main/examples/video.jpg" width="560" alt="The demo video: a letter and a whole chat read on a laptop"></a>
+
 **A letter, photographed at an angle, a shadow across it:**
 
 <img src="https://huggingface.co/CaveMindLabs/cavescribe/resolve/main/examples/letter.jpg" width="340" alt="A photographed bill">
